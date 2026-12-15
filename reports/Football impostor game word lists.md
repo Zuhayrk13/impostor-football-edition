@@ -1,0 +1,1285 @@
+# Kane, Spain and PSG reshape the deck
+
+A pass-the-phone Football Impostor game works best with **18 tight categories and about 1,200 short, name-only secret words**, each tagged Easy, Medium or Hard. The lists below mix evergreen material (legends, derbies, terms, stadiums) with what happened in 2025-26. Harry Kane won the 2026 Ballon d'Or. Spain won the 2026 World Cup by beating Argentina 1-0. PSG retained the Champions League against Arsenal, and Arsenal won their first Premier League title in 22 years. The 2026 window and managerial changes reshaped the elite game, and those changes drive the main design rule: **store people as names only and never attach a club**. Pep Guardiola, Arne Slot, Ruben Amorim and Didier Deschamps all left their jobs in 2026, and stars such as Salah, Rodri, Lewandowski and Griezmann changed clubs, so club labels would go out of date within a season. The lists also leave out entries the research flagged as unverified, muddled or obscure. They avoid tragedy-related words entirely, for example Diogo Jota and the Eriksen collapse. The result is a deck that casual players, regular fans and football obsessives can all play. A difficulty filter (default Easy + Medium) keeps a mixed group fair.
+
+## Spain, Kane and PSG anchor the 2026 storyline
+
+The biggest new words come from a small number of 2026 events. **Spain beat Argentina 1-0 after extra time in the World Cup final at MetLife Stadium on 19 July 2026**, through a 106th-minute goal from substitute Ferran Torres. It was Spain's second title, and Enzo Fernández was sent off ([NPR](https://www.npr.org/2026/07/19/nx-s1-5899071/2026-world-cup-fifa-argentina-spain-final-championship)). Spain also took most of the tournament awards: **Rodri won the Golden Ball, Unai Simón the Golden Glove and Pau Cubarsí Best Young Player**. Kylian Mbappé became the first player to win two Golden Boots, with 10 goals ([Al Jazeera](https://www.aljazeera.com/sports/2026/7/20/mbappe-takes-home-second-golden-boot-spain-sweeps-world-cup-awards)). Lionel Messi scored his first World Cup hat-trick, against Algeria, which drew him level with Miroslav Klose's record of 16 World Cup goals ([SI](https://www.si.com/soccer/lionel-messi-scores-hat-trick-matches-all-time-world-cup-record-in-opening-win)). Norway knocked out Brazil, and Curaçao became the smallest nation ever to play at a World Cup ([Fox Sports](https://www.foxsports.com/stories/soccer/50-best-moments-2026-fifa-world-cup)). Italy missed a third straight World Cup after losing the playoff final to Bosnia and Herzegovina on penalties ([theScore](https://thescore.com/worldcup/news/3512012)).
+
+The club season gave the deck several first-time trophy stories. **Arsenal won the 2025-26 Premier League, their first title in 22 years** ([Premier League](https://www.premierleague.com/en/news/4662306)). **PSG beat Arsenal 4-3 on penalties after a 1-1 draw in Budapest** to become the first club since Real Madrid to retain the Champions League ([Euronews](https://www.euronews.com/2026/05/30/paris-saint-germain-wins-the-champions-league-after-penalty-shootout-victory-against-arsen)). Aston Villa beat Freiburg 3-0 for their first major trophy in 30 years ([Fox Sports](https://www.foxsports.com/articles/soccer/aston-villa-ends-its-30year-trophy-drought-with-30-win-over-freiburg-in-europa-league-final)), and Crystal Palace won the Conference League against Rayo Vallecano ([ABC News](https://abcnews.com/US/wireStory/crystal-palace-wins-european-trophy-beating-rayo-vallecano-133363596)). **Harry Kane's Ballon d'Or, presented at the London Palladium, made him the first English winner since Michael Owen in 2001.** Alexia Putellas won a third women's Ballon d'Or and Lamine Yamal a third straight Kopa Trophy ([theScore](https://www.thescore.com/news/3635375/2026-ballon-d-or-kane-ends-englands-drought-putellas-claims-3-rd-trophy)). Africa produced a strange headline of its own. Senegal won the AFCON 2025 final on the pitch, after a walk-off during the match, but CAF later awarded the title to Morocco ([Euronews](https://euronews.com/2026/03/18/morocco-declared-afcon-2025-winners-after-caf-overturns-final-defeat-to-senegal)).
+
+## Club labels go stale within a season
+
+The case for name-only words comes from how much changed in 2026. **Enzo Maresca replaced Pep Guardiola at Manchester City** ([Al Jazeera](https://www.aljazeera.com/sports/2026/6/29/enzo-maresca-appointed-man-city-manager-to-succeed-pep-guardiola)). Andoni Iraola replaced Slot at Liverpool, and Matthias Jaissle replaced Eddie Howe at Newcastle ([Sky Sports](https://www.skysports.com/football/news/13574814/premier-league-managers-2026-27-record-new-bosses-manager-changes-and-tenure)). **José Mourinho returned to Real Madrid** ([SI](https://www.si.com/soccer/real-madrid-2026-27-season-preview-jose-mourinho-tasked-rewinding-clock)) and **Zinedine Zidane replaced Deschamps as France coach** ([Yahoo Sports](https://sports.yahoo.com/articles/zinedine-zidane-officially-appointed-france-143655745.html)). As recently as November 2026, Mauricio Pochettino left the USA job to replace Michael Carrick at Manchester United, and Thomas Frank took over Crystal Palace ([ESPN](https://www.espn.co.uk/football/story/_/id/50779132/thomas-frank-mauricio-pochettino-crystal-palace-manchester-united)). The transfer market was just as busy. Premier League clubs spent a record amount in summer 2026. Enzo Fernández moved from Chelsea to Man City, Morgan Rogers from Villa to Chelsea, and Elliot Anderson to City ([Al Jazeera](https://aljazeera.com/sports/2026/9/2/summer-transfers-2026-all-to-know-as-premier-league-signings-break-records)). Bradley Barcola joined Liverpool after Salah left ([Irish News](https://www.irishnews.com/sport/soccer/liverpools-transfer-window-in-focus-barcola-joins-as-life-without-salah-begins-CBUKOJOABRO3POYY7R6ZZWHH3M/)). Lewandowski joined Chicago Fire ([SI](https://www.si.com/soccer/robert-lewandowski-becomes-latest-soccer-legend-in-mls-official)) and Griezmann joined Orlando City ([Orlando City](https://www.orlandocitysc.com/news/global-soccer-icon-and-world-cup-winner-antoine-griezmann-to-join-orlando-city-sc)).
+
+The Premier League itself changed shape. **Coventry City (under Frank Lampard), Ipswich Town and Hull City were promoted for 2026-27, and Wolves, Burnley and West Ham went down** ([NBC Sports](https://www.nbcsportsbayarea.com/news/sports/soccer/premier-league-teams-2026-27/)). Messi and Ronaldo are both still playing club football but have reportedly finished with international football ([NPR](https://www.npr.org/2026/07/06/g-s1-132202/world-cup-retire-ronaldo-neymar-ochoa-neuer)), so they stay in Current Stars. Busquets and Jordi Alba retired after Inter Miami's 2025 MLS Cup win ([SI](https://www.si.com/soccer/inter-miami-messi-project-mls-cup-alba-busquets-retire-glory)) and move to Legends. Daniel Levy left Tottenham in September 2025 ([Tottenham Hotspur](https://www.tottenhamhotspur.com/news/2025/september/tottenham-hotspur-announces-departure-of-executive-chairman-daniel-levy/?mobilev2=true)), but he is still a recognisable name, so he stays in the deck with no title attached. Gary Lineker stays too, even though Kelly Cates, Gabby Logan and Mark Chapman now present Match of the Day ([Soccerway](https://www.soccerway.com/news/soccer-premier-league-bbc-s-match-of-the-day-unveils-new-trio-of-hosts-to-replace-departing-lineker/OxCCxmmK)).
+
+## How the deck is built, and what was cut
+
+Each word appears in exactly one category, filed under the main reason fans know that person. Thierry Henry and Wayne Rooney therefore sit in Legends rather than Pundits, while Roy Keane, Gary Neville, Jamie Carragher, Rio Ferdinand, Ian Wright and Peter Crouch sit in Pundits rather than Premier League Icons. Xabi Alonso and Vincent Kompany are Managers, but Zidane, Lampard and Forlán stay with the players. Goalkeepers live only in Goalkeepers, and teenagers and Golden Boy contenders such as Cubarsí, Doué, Güler, Endrick and Yıldız live only in Wonderkids. Cubarsí won the 2026 Golden Boy ahead of Yan Diomande and Warren Zaire-Emery ([Sky Sport Italia](https://sport.sky.it/calcio/2026/11/09/golden-boy-2026-vincitori-premi)). Terms that are really trophies (Ballon d'Or, Golden Boot, Treble) appear only in Competitions, "Invincibles" only in Iconic Moments, and "Bosman" in Terms rather than Transfers. To hold the deck at **18 categories**, celebrations, kit brands, video games, TV shows and chants share one **Celebrations & Culture** category, and pundits, owners, executives and referees share one off-pitch category.
+
+The cuts fell into four groups. The first was entries the researchers flagged as wrong or uncertain: Salah to Trabzonspor (single-source reporting), Lamine Yamal's "6-7" gesture, Kane's "running fist", and nicknames such as "Donatello", "Cardiff Express", "The Wall" and "The Process". The second was muddled entries, such as "Rio Ferdinand / John Obi Mikel", "Firmino no-look", and the unverified World Cup items "Kane Azteca winner" and "Paraguay beat Germany". The third was taste: Fowler's line-sniffing celebration, the Eriksen collapse, and figures whose fame is now dominated by off-field scandal. The fourth was the non-football "Croke Park" trick entry. Transfers are phrased "Player to Club" with no fee, because fees are trivia rather than clue material and outlets disagree on them. Two source-verified celebrations anchor the culture list: Haaland's "zen" pose ([Premier League](https://www.premierleague.com/en/news/4677255/explained-erling-haalands-zen-celebration)) and Palmer's "cold" shiver ([Goal](https://www.goal.com/en/news/cole-palmer-cold-celebration-meaning/blt8783aa76f0ab1673)).
+
+## Caveats that matter for play
+
+Difficulty tags are editorial judgement, because no public "fame index" exists. Hard words cluster in nicknames, foreign derbies and recent signings, so new groups should start on Easy + Medium. Some current names could not be fully confirmed for December 2026. These include whether Sergio Ramos, Thiago Silva, Suárez, Cavani and Di María have retired, several national-team coaches after the World Cup (Scaloni, Nagelsmann, de la Fuente, Martínez), the Serie A and Bundesliga coaches outside Inter and Bayern, and the 2026 transfer fees, which conflict between sources. Aitana Bonmatí missed the 2026 shortlist after breaking her leg ([Outlook India](https://www.outlookindia.com/sports/football/ballon-dor-2026-shortlist-messi-ronaldo-bonmati-lionel-messi-kylian-mbappe-lamine-yamal)), but she remains an Easy word. None of this breaks the game, because no club, fee or status is shown, but a quick check before each new season is worthwhile. The 2026-27 Premier League line-up was worked out from the promotions and relegations rather than read from an official list. Some long-standing Hard-tier nicknames also come from general knowledge rather than a checked source.
+
+## Conclusion
+
+The best impostor words are ones where several clue routes lead to the same word: a person, a place and a moment. That is why recent stories like "Ferran Torres World Cup Winner", "PSG 5-0 Inter" and "Arsenal Win the League" work as well as evergreen entries like "Hand of God". The deck should be treated as a living file. Club-free names keep the people categories accurate for years. The real upkeep is a once-a-season refresh: add each year's Ballon d'Or, World Cup or Euros moments and the biggest transfers, and move retiring stars from Current Stars to Legends.
+
+## Word lists
+
+### Current Stars
+- Lionel Messi | E
+- Cristiano Ronaldo | E
+- Kylian Mbappé | E
+- Erling Haaland | E
+- Lamine Yamal | E
+- Vinícius Júnior | E
+- Jude Bellingham | E
+- Harry Kane | E
+- Mohamed Salah | E
+- Neymar | E
+- Kevin De Bruyne | E
+- Robert Lewandowski | E
+- Antoine Griezmann | E
+- Karim Benzema | E
+- Luka Modrić | E
+- Bukayo Saka | E
+- Ousmane Dembélé | E
+- Raphinha | E
+- Pedri | E
+- Rodri | E
+- Virgil van Dijk | E
+- Bruno Fernandes | E
+- Son Heung-min | E
+- Declan Rice | E
+- Phil Foden | E
+- Cole Palmer | E
+- Sadio Mané | E
+- Jack Grealish | E
+- Raheem Sterling | E
+- Marcus Rashford | E
+- Florian Wirtz | M
+- Jamal Musiala | M
+- Lautaro Martínez | M
+- Julián Álvarez | M
+- Federico Valverde | M
+- Achraf Hakimi | M
+- Khvicha Kvaratskhelia | M
+- Victor Osimhen | M
+- Alexander Isak | M
+- Martin Ødegaard | M
+- William Saliba | M
+- Gabriel Magalhães | M
+- Trent Alexander-Arnold | M
+- Alexis Mac Allister | M
+- Dominik Szoboszlai | M
+- Bradley Barcola | M
+- Vitinha | M
+- João Neves | M
+- Nuno Mendes | M
+- Marquinhos | M
+- Michael Olise | M
+- Luis Díaz | M
+- Leroy Sané | M
+- Joshua Kimmich | M
+- Thomas Müller | M
+- Frenkie de Jong | M
+- Gavi | M
+- Ferran Torres | M
+- Dani Olmo | M
+- Enzo Fernández | M
+- Moisés Caicedo | M
+- Marc Cucurella | M
+- Cody Gakpo | M
+- Rafael Leão | M
+- Dušan Vlahović | M
+- Nicolò Barella | M
+- Scott McTominay | M
+- Romelu Lukaku | M
+- Paulo Dybala | M
+- Viktor Gyökeres | M
+- Bruno Guimarães | M
+- Anthony Gordon | M
+- Morgan Rogers | M
+- Ollie Watkins | M
+- Eberechi Eze | M
+- Bryan Mbeumo | M
+- Matheus Cunha | M
+- Benjamin Šeško | M
+- Hugo Ekitiké | M
+- Riyad Mahrez | M
+- João Félix | M
+- Kingsley Coman | M
+- Theo Hernández | M
+- Darwin Núñez | M
+- Rúben Dias | M
+- Bernardo Silva | M
+- Christian Pulisic | M
+- Xavi Simons | M
+- Jeremy Doku | M
+- Nico Williams | M
+- Dani Carvajal | M
+- Antonio Rüdiger | M
+- Eduardo Camavinga | M
+- Aurélien Tchouaméni | M
+- Rodrygo | M
+- Ivan Toney | M
+- Jordan Henderson | M
+- Nicolás Jackson | H
+- Hakan Çalhanoğlu | H
+- Ademola Lookman | H
+- Elliot Anderson | H
+- Alexander Sørloth | H
+- Antoine Semenyo | H
+- Mikel Oyarzabal | H
+- Federico Chiesa | H
+- Julián Quiñones | H
+- Lucas Paquetá | H
+
+### Legends
+- Pelé | E
+- Diego Maradona | E
+- Zinedine Zidane | E
+- Ronaldo Nazário | E
+- Ronaldinho | E
+- David Beckham | E
+- Johan Cruyff | E
+- Franz Beckenbauer | E
+- Paolo Maldini | E
+- Kaká | E
+- Andrea Pirlo | E
+- Zlatan Ibrahimović | E
+- Xavi | E
+- Andrés Iniesta | E
+- Francesco Totti | E
+- Roberto Carlos | E
+- Gareth Bale | E
+- Luis Suárez | E
+- Thierry Henry | E
+- Wayne Rooney | E
+- Sergio Ramos | M
+- Carles Puyol | M
+- Alessandro Del Piero | M
+- Roberto Baggio | M
+- Fabio Cannavaro | M
+- Alessandro Nesta | M
+- Michel Platini | M
+- Marco van Basten | M
+- Ruud Gullit | M
+- George Best | M
+- Bobby Charlton | M
+- Bobby Moore | M
+- Eusébio | M
+- Zico | M
+- Romário | M
+- Rivaldo | M
+- Cafu | M
+- Marcelo | M
+- Samuel Eto'o | M
+- George Weah | M
+- Jay-Jay Okocha | M
+- Gabriel Batistuta | M
+- Luís Figo | M
+- Raúl | M
+- David Villa | M
+- Sergio Busquets | M
+- Jordi Alba | M
+- Gerard Piqué | M
+- Toni Kroos | M
+- Mesut Özil | M
+- Bastian Schweinsteiger | M
+- Philipp Lahm | M
+- Miroslav Klose | M
+- Michael Ballack | M
+- Lothar Matthäus | M
+- Arjen Robben | M
+- Wesley Sneijder | M
+- Clarence Seedorf | M
+- Edgar Davids | M
+- Franck Ribéry | M
+- Claude Makélélé | M
+- Andriy Shevchenko | M
+- Pavel Nedvěd | M
+- Ferenc Puskás | M
+- Alfredo Di Stéfano | M
+- Chicharito | M
+- Landon Donovan | M
+- Edinson Cavani | M
+- Ángel Di María | M
+- Carlos Tevez | M
+- Pepe | M
+- Thiago Silva | M
+- Garrincha | H
+- Juan Román Riquelme | H
+- Hernán Crespo | H
+- Javier Zanetti | H
+- Rui Costa | H
+- Deco | H
+- Gerd Müller | H
+- Karl-Heinz Rummenigge | H
+- Patrick Kluivert | H
+- Frank Rijkaard | H
+- Lilian Thuram | H
+- Marcel Desailly | H
+- Robert Pirès | H
+- Hristo Stoichkov | H
+- Gheorghe Hagi | H
+- Michael Laudrup | H
+- Hugo Sánchez | H
+- Cuauhtémoc Blanco | H
+- Diego Forlán | H
+
+### Premier League Icons
+- Alan Shearer | E
+- Steven Gerrard | E
+- Frank Lampard | E
+- John Terry | E
+- Didier Drogba | E
+- Eric Cantona | E
+- Ryan Giggs | E
+- Fernando Torres | E
+- Sergio Agüero | E
+- Eden Hazard | E
+- Jamie Vardy | E
+- Paul Scholes | M
+- Patrick Vieira | M
+- Dennis Bergkamp | M
+- Sol Campbell | M
+- Ashley Cole | M
+- Michael Owen | M
+- Robbie Fowler | M
+- David Silva | M
+- Yaya Touré | M
+- N'Golo Kanté | M
+- Robin van Persie | M
+- Cesc Fàbregas | M
+- Jermain Defoe | M
+- James Milner | M
+- Paul Gascoigne | M
+- Tony Adams | H
+- Les Ferdinand | H
+- Matt Le Tissier | H
+
+### Goalkeepers
+- Gianluigi Buffon | E
+- Iker Casillas | E
+- Manuel Neuer | E
+- Thibaut Courtois | E
+- Alisson Becker | E
+- Emi Martínez | E
+- Peter Schmeichel | M
+- Oliver Kahn | M
+- Petr Čech | M
+- Edwin van der Sar | M
+- David Seaman | M
+- René Higuita | M
+- Ederson | M
+- Gianluigi Donnarumma | M
+- Marc-André ter Stegen | M
+- Jan Oblak | M
+- David de Gea | M
+- Hugo Lloris | M
+- Keylor Navas | M
+- Mike Maignan | M
+- André Onana | M
+- Jordan Pickford | M
+- David Raya | M
+- Unai Simón | M
+- Yassine Bounou | M
+- Guillermo Ochoa | M
+- Wojciech Szczęsny | M
+- Lev Yashin | H
+- Gordon Banks | H
+- Jens Lehmann | H
+- Dida | H
+- Víctor Valdés | H
+- José Luis Chilavert | H
+- Aaron Ramsdale | H
+- Yann Sommer | H
+- Diogo Costa | H
+- Gregor Kobel | H
+- Joan García | H
+- Robert Sánchez | H
+- Nick Pope | H
+
+### Wonderkids
+- Pau Cubarsí | M
+- Désiré Doué | M
+- Estêvão | M
+- Endrick | M
+- Arda Güler | M
+- Kobbie Mainoo | M
+- Warren Zaire-Emery | M
+- Franco Mastantuono | M
+- Dean Huijsen | M
+- Kenan Yıldız | M
+- Alejandro Garnacho | M
+- Ethan Nwaneri | M
+- Jobe Bellingham | M
+- Mathys Tel | M
+- Rayan Cherki | M
+- Fermín López | M
+- Leny Yoro | M
+- Yan Diomande | H
+- Ayyoub Bouaddi | H
+- Rico Lewis | H
+- Myles Lewis-Skelly | H
+- Max Dowman | H
+- Rio Ngumoha | H
+- Lennart Karl | H
+- Jamie Gittens | H
+- Kendry Páez | H
+- Claudio Echeverri | H
+- Senny Mayulu | H
+- Luka Vušković | H
+- Jorrel Hato | H
+- Archie Gray | H
+- Marc Guiu | H
+- Marc Casadó | H
+- Gonzalo García | H
+- Mikey Moore | H
+- Kees Smit | H
+
+### Women's Football
+- Alexia Putellas | E
+- Aitana Bonmatí | E
+- Megan Rapinoe | E
+- Alex Morgan | E
+- Marta | E
+- Sam Kerr | M
+- Lucy Bronze | M
+- Leah Williamson | M
+- Chloe Kelly | M
+- Alessia Russo | M
+- Lauren James | M
+- Mary Earps | M
+- Beth Mead | M
+- Ada Hegerberg | M
+- Pernille Harder | M
+- Wendie Renard | M
+- Bunny Shaw | M
+- Barbra Banda | M
+- Sophia Wilson | M
+- Trinity Rodman | M
+- Vivianne Miedema | M
+- Salma Paralluelo | M
+- Mia Hamm | M
+- Abby Wambach | M
+- Caroline Graham Hansen | H
+- Kadidiatou Diani | H
+- Mallory Swanson | H
+- Lindsey Heaps | H
+- Lieke Martens | H
+- Fridolina Rolfö | H
+- Mariona Caldentey | H
+- Ewa Pajor | H
+- Klara Bühl | H
+- Lena Oberdorf | H
+- Caroline Weir | H
+- Tessa Wullaert | H
+- Selma Bacha | H
+- Esmee Brugts | H
+- Momoko Tanikawa | H
+- Linda Caicedo | H
+- Birgit Prinz | H
+- Steph Houghton | H
+- Kelly Smith | H
+
+### Clubs
+- Arsenal | E
+- Aston Villa | E
+- Chelsea | E
+- Crystal Palace | E
+- Everton | E
+- Leeds United | E
+- Liverpool | E
+- Man City | E
+- Man United | E
+- Newcastle | E
+- Tottenham | E
+- West Ham | E
+- Wolves | E
+- Leicester City | E
+- Real Madrid | E
+- Barcelona | E
+- Atlético Madrid | E
+- Juventus | E
+- AC Milan | E
+- Inter Milan | E
+- Napoli | E
+- Roma | E
+- Bayern Munich | E
+- Borussia Dortmund | E
+- PSG | E
+- Ajax | E
+- Celtic | E
+- Rangers | E
+- Boca Juniors | E
+- Al Nassr | E
+- Inter Miami | E
+- Bournemouth | M
+- Brentford | M
+- Brighton | M
+- Coventry City | M
+- Fulham | M
+- Hull City | M
+- Ipswich Town | M
+- Nottingham Forest | M
+- Sunderland | M
+- Burnley | M
+- Southampton | M
+- Sheffield United | M
+- Middlesbrough | M
+- Wrexham | M
+- Norwich City | M
+- Watford | M
+- Stoke City | M
+- Sevilla | M
+- Valencia | M
+- Villarreal | M
+- Real Sociedad | M
+- Athletic Bilbao | M
+- Real Betis | M
+- Lazio | M
+- Atalanta | M
+- Fiorentina | M
+- Bayer Leverkusen | M
+- RB Leipzig | M
+- Eintracht Frankfurt | M
+- Schalke | M
+- Marseille | M
+- Lyon | M
+- Monaco | M
+- Benfica | M
+- Porto | M
+- Sporting CP | M
+- PSV | M
+- Feyenoord | M
+- Galatasaray | M
+- Fenerbahçe | M
+- Beşiktaş | M
+- River Plate | M
+- Flamengo | M
+- Palmeiras | M
+- Santos | M
+- Corinthians | M
+- Al Hilal | M
+- Al Ittihad | M
+- LA Galaxy | M
+- Derby County | H
+- Blackburn Rovers | H
+- QPR | H
+- Girona | H
+- Rayo Vallecano | H
+- Como | H
+- Bologna | H
+- Stuttgart | H
+- Freiburg | H
+- Borussia Mönchengladbach | H
+- Union Berlin | H
+- Lille | H
+- Nice | H
+- Braga | H
+- AZ Alkmaar | H
+- Aberdeen | H
+- Hearts | H
+- Trabzonspor | H
+- Club Brugge | H
+- Anderlecht | H
+- Red Bull Salzburg | H
+- Olympiacos | H
+- Shakhtar Donetsk | H
+- Dinamo Zagreb | H
+- Red Star Belgrade | H
+- FC Copenhagen | H
+- Bodø/Glimt | H
+- São Paulo | H
+- Fluminense | H
+- Botafogo | H
+- Racing Club | H
+- Independiente | H
+- Peñarol | H
+- Nacional | H
+- Al Ahli | H
+- LAFC | H
+- New York Red Bulls | H
+- Seattle Sounders | H
+- Club América | H
+- Al Ahly | H
+
+### National Teams
+- Brazil | E
+- Argentina | E
+- France | E
+- England | E
+- Spain | E
+- Germany | E
+- Italy | E
+- Portugal | E
+- Netherlands | E
+- Belgium | E
+- Croatia | E
+- USA | E
+- Mexico | E
+- Morocco | E
+- Japan | E
+- Canada | M
+- Uruguay | M
+- Colombia | M
+- Chile | M
+- Senegal | M
+- Egypt | M
+- Nigeria | M
+- Ghana | M
+- Cameroon | M
+- Ivory Coast | M
+- Algeria | M
+- South Korea | M
+- Saudi Arabia | M
+- Australia | M
+- Iran | M
+- Qatar | M
+- Switzerland | M
+- Norway | M
+- Sweden | M
+- Denmark | M
+- Poland | M
+- Scotland | M
+- Wales | M
+- Republic of Ireland | M
+- Türkiye | M
+- Ecuador | H
+- Paraguay | H
+- Peru | H
+- Tunisia | H
+- Cape Verde | H
+- DR Congo | H
+- Jordan | H
+- Uzbekistan | H
+- Iraq | H
+- Austria | H
+- Czechia | H
+- Bosnia and Herzegovina | H
+- Serbia | H
+- Ukraine | H
+- Iceland | H
+- New Zealand | H
+- Curaçao | H
+- Haiti | H
+- Panama | H
+- Jamaica | H
+
+### Stadiums
+- Wembley | E
+- Old Trafford | E
+- Anfield | E
+- Emirates Stadium | E
+- Etihad Stadium | E
+- Stamford Bridge | E
+- Tottenham Hotspur Stadium | E
+- Camp Nou | E
+- Santiago Bernabéu | E
+- San Siro | E
+- Allianz Arena | E
+- Signal Iduna Park | E
+- Maracanã | E
+- St James' Park | M
+- Villa Park | M
+- Goodison Park | M
+- London Stadium | M
+- Selhurst Park | M
+- Elland Road | M
+- Stadium of Light | M
+- Craven Cottage | M
+- Metropolitano | M
+- Allianz Stadium | M
+- Stadio Olimpico | M
+- Stadio Diego Armando Maradona | M
+- Parc des Princes | M
+- Stade de France | M
+- Estádio da Luz | M
+- Johan Cruyff Arena | M
+- Celtic Park | M
+- Ibrox | M
+- La Bombonera | M
+- El Monumental | M
+- Estadio Azteca | M
+- MetLife Stadium | M
+- Lusail Stadium | M
+- Hill Dickinson Stadium | H
+- City Ground | H
+- Molineux | H
+- Portman Road | H
+- Mestalla | H
+- San Mamés | H
+- Ramón Sánchez-Pizjuán | H
+- BayArena | H
+- Olympiastadion Berlin | H
+- Stade Vélodrome | H
+- Estádio do Dragão | H
+- De Kuip | H
+- Hampden Park | H
+- RAMS Park | H
+- Atatürk Olympic Stadium | H
+- Puskás Aréna | H
+- Estadio Centenario | H
+- SoFi Stadium | H
+- AT&T Stadium | H
+- Rose Bowl | H
+- Soccer City | H
+- King Fahd Stadium | H
+- Principality Stadium | H
+
+### Competitions & Trophies
+- World Cup | E
+- Champions League | E
+- Europa League | E
+- Premier League | E
+- FA Cup | E
+- Carabao Cup | E
+- Euros | E
+- Copa América | E
+- La Liga | E
+- Serie A | E
+- Bundesliga | E
+- Ballon d'Or | E
+- Golden Boot | E
+- Conference League | M
+- Community Shield | M
+- AFCON | M
+- Nations League | M
+- Club World Cup | M
+- UEFA Super Cup | M
+- Copa del Rey | M
+- Coppa Italia | M
+- Ligue 1 | M
+- Eredivisie | M
+- Scottish Premiership | M
+- Saudi Pro League | M
+- MLS Cup | M
+- Copa Libertadores | M
+- Championship | M
+- Women's World Cup | M
+- Golden Ball | M
+- Golden Glove | M
+- Puskás Award | M
+- The Best FIFA Award | M
+- PFA Player of the Year | M
+- Manager of the Month | M
+- Treble | M
+- Asian Cup | H
+- Gold Cup | H
+- Intercontinental Cup | H
+- Supercopa de España | H
+- DFB-Pokal | H
+- Coupe de France | H
+- Primeira Liga | H
+- Süper Lig | H
+- Copa Sudamericana | H
+- Olympic Football | H
+- Women's Champions League | H
+- Kopa Trophy | H
+- Yashin Trophy | H
+- European Golden Shoe | H
+
+### Managers
+- Pep Guardiola | E
+- Jürgen Klopp | E
+- José Mourinho | E
+- Carlo Ancelotti | E
+- Sir Alex Ferguson | E
+- Arsène Wenger | E
+- Mikel Arteta | E
+- Enzo Maresca | E
+- Xabi Alonso | E
+- Mauricio Pochettino | E
+- Unai Emery | E
+- Hansi Flick | E
+- Diego Simeone | E
+- Vincent Kompany | E
+- Luis Enrique | E
+- Antonio Conte | E
+- Thomas Tuchel | E
+- Gennaro Gattuso | E
+- Didier Deschamps | E
+- Louis van Gaal | E
+- Rafael Benítez | E
+- Claudio Ranieri | E
+- Harry Redknapp | E
+- Sam Allardyce | E
+- Gareth Southgate | E
+- Andoni Iraola | M
+- Roberto De Zerbi | M
+- Thomas Frank | M
+- Oliver Glasner | M
+- Álvaro Arbeloa | M
+- David Moyes | M
+- Cristian Chivu | M
+- Massimiliano Allegri | M
+- Luciano Spalletti | M
+- Gian Piero Gasperini | M
+- Niko Kovač | M
+- Julian Nagelsmann | M
+- Lionel Scaloni | M
+- Luis de la Fuente | M
+- Roberto Martínez | M
+- Ronald Koeman | M
+- Rafa Márquez | M
+- Walid Regragui | M
+- Arne Slot | M
+- Eddie Howe | M
+- Ruben Amorim | M
+- Michael Carrick | M
+- Ange Postecoglou | M
+- Erik ten Hag | M
+- Marcelo Bielsa | M
+- Sean Dyche | M
+- Bill Shankly | M
+- Brian Clough | M
+- Sir Matt Busby | M
+- Sir Bobby Robson | M
+- Fabio Capello | M
+- Marcello Lippi | M
+- Vicente del Bosque | M
+- Jupp Heynckes | M
+- Roy Hodgson | M
+- Joachim Löw | M
+- Luiz Felipe Scolari | M
+- Kevin Keegan | M
+- Kenny Dalglish | M
+- Tony Pulis | M
+- Neil Warnock | M
+- Guus Hiddink | M
+- Matthias Jaissle | H
+- Fabian Hürzeler | H
+- Marco Rose | H
+- Keith Andrews | H
+- Daniel Farke | H
+- Régis Le Bris | H
+- Gary O'Neil | H
+- Rudi Garcia | H
+- Ståle Solbakken | H
+- Arrigo Sacchi | H
+- Bob Paisley | H
+- Sir Alf Ramsey | H
+- Rinus Michels | H
+- Ernst Happel | H
+- Helenio Herrera | H
+- Giovanni Trapattoni | H
+- Ottmar Hitzfeld | H
+- Gérard Houllier | H
+- Otto Rehhagel | H
+- Carlos Bilardo | H
+- César Luis Menotti | H
+- Zdeněk Zeman | H
+
+### Pundits, Owners & Refs
+- Gary Neville | E
+- Jamie Carragher | E
+- Roy Keane | E
+- Micah Richards | E
+- Gary Lineker | E
+- Ian Wright | E
+- Rio Ferdinand | E
+- Peter Crouch | E
+- Fabrizio Romano | E
+- Piers Morgan | E
+- KSI | E
+- Florentino Pérez | E
+- Todd Boehly | E
+- Sheikh Mansour | E
+- Jim Ratcliffe | E
+- The Glazers | E
+- Daniel Levy | E
+- Nasser Al-Khelaifi | E
+- Roman Abramovich | E
+- Ryan Reynolds | E
+- Gianni Infantino | E
+- Pierluigi Collina | E
+- Michael Oliver | E
+- Mike Dean | E
+- Chris Sutton | M
+- Paul Merson | M
+- Jeff Stelling | M
+- Graeme Souness | M
+- Joe Cole | M
+- Martin Keown | M
+- Kelly Cates | M
+- Gabby Logan | M
+- Mark Chapman | M
+- Laura Woods | M
+- Kate Abdo | M
+- Jamie Redknapp | M
+- Martin Tyler | M
+- Peter Drury | M
+- Andy Gray | M
+- David Ornstein | M
+- Robbie Lyle | M
+- Troopz | M
+- Mark Goldbridge | M
+- Chunkz | M
+- Ally McCoist | M
+- Jamie O'Hara | M
+- Joan Laporta | M
+- John W. Henry | M
+- Stan Kroenke | M
+- Evangelos Marinakis | M
+- Mike Ashley | M
+- Rob McElhenney | M
+- Sepp Blatter | M
+- Howard Webb | M
+- Anthony Taylor | M
+- Mark Clattenburg | M
+- Danny Murphy | H
+- Guy Mowbray | H
+- Clive Tyldesley | H
+- Spencer FC | H
+- Miniminter | H
+- Simon Jordan | H
+- Craig Burley | H
+- Rebecca Lowe | H
+- Khaldoon Al Mubarak | H
+- Tony Bloom | H
+- Yasir Al-Rumayyan | H
+- Uli Hoeneß | H
+- Josep Maria Bartomeu | H
+- Aleksander Čeferin | H
+- Javier Tebas | H
+- Richard Masters | H
+- Graham Poll | H
+- Paul Tierney | H
+- Stuart Attwell | H
+- Szymon Marciniak | H
+
+### Iconic Moments
+- Hand of God | E
+- Aguerooooo | E
+- Miracle of Istanbul | E
+- Zidane Headbutt | E
+- Gerrard Slip | E
+- Leicester 5000-1 | E
+- Germany 7-1 Brazil | E
+- Messi Lifts the World Cup | E
+- Suárez Bite | E
+- Ronaldo Bicycle Kick v Juventus | E
+- Drogba Munich Penalty | E
+- Invincibles | E
+- Arsenal Win the League | E
+- Spain Win the 2026 World Cup | E
+- Goal of the Century | M
+- Mbappé Final Hat-Trick | M
+- La Remontada | M
+- Rooney Bicycle Kick | M
+- Suárez Handball v Ghana | M
+- Beckham Halfway Line Goal | M
+- Beckham Free Kick v Greece | M
+- Beckham Red Card 1998 | M
+- Henry Handball | M
+- Lampard Ghost Goal | M
+- They Think It's All Over | M
+- Baggio Penalty Miss | M
+- Man United 1999 Treble | M
+- Iniesta World Cup Winner | M
+- Corner Taken Quickly | M
+- Bale Kyiv Bicycle Kick | M
+- Karius Errors | M
+- Ramos 92:48 | M
+- Terry Slip in Moscow | M
+- Cantona Kung-Fu Kick | M
+- Götze World Cup Winner | M
+- Greece Win Euro 2004 | M
+- It's Coming Rome | M
+- Saudi Arabia Beat Argentina | M
+- Morocco Semi-Final Run | M
+- Spain Win Euro 2024 | M
+- Bellingham Bicycle v Slovakia | M
+- PSG 5-0 Inter | M
+- PSG Beat Arsenal on Penalties | M
+- Ferran Torres World Cup Winner | M
+- Messi Hat-Trick v Algeria | M
+- Dibu Martínez Save | H
+- Zidane Panenka | H
+- Bergkamp Turn | H
+- Gazza Tears | H
+- Ronaldinho Bernabéu Ovation | H
+- Iniestazo | H
+- Lucas Moura Hat-Trick v Ajax | H
+- Messi Goal v Getafe | H
+- Denmark Euro 92 | H
+- Watkins Winner v Netherlands | H
+- Norway Beat Brazil | H
+- Curaçao at the World Cup | H
+- Villa Win the Europa League | H
+- Palace Win the Conference League | H
+- AFCON Final Walk-Off | H
+
+### Football Terms
+- Offside | E
+- VAR | E
+- Penalty | E
+- Free Kick | E
+- Corner Kick | E
+- Throw-In | E
+- Yellow Card | E
+- Red Card | E
+- Hat-Trick | E
+- Own Goal | E
+- Clean Sheet | E
+- Nutmeg | E
+- Bicycle Kick | E
+- Header | E
+- Penalty Shootout | E
+- Extra Time | E
+- Stoppage Time | E
+- Half-Time | E
+- Kick-Off | E
+- Captain's Armband | E
+- Substitute | E
+- Dive | E
+- Handball | E
+- Free-Kick Wall | E
+- Hitting the Post | E
+- Volley | E
+- Chip | E
+- Counter-Attack | E
+- Assist | E
+- One-on-One | E
+- Transfer Deadline Day | E
+- Loan Move | E
+- Relegation | E
+- Promotion | E
+- Derby | E
+- Linesman | E
+- Fergie Time | M
+- Top Bins | M
+- Screamer | M
+- Tap-In | M
+- Rabona | M
+- Panenka | M
+- Elastico | M
+- Step-Over | M
+- Cruyff Turn | M
+- Rainbow Flick | M
+- Tiki-Taka | M
+- Park the Bus | M
+- High Press | M
+- Offside Trap | M
+- Long Ball | M
+- Box-to-Box | M
+- Number 10 | M
+- Target Man | M
+- Sweeper Keeper | M
+- Wing-Back | M
+- 4-4-2 | M
+- 4-3-3 | M
+- Back Three | M
+- Release Clause | M
+- Free Transfer | M
+- Play-Off Final | M
+- Away Goals Rule | M
+- Double | M
+- Six-Pointer | M
+- Group of Death | M
+- Ultras | M
+- Vote of Confidence | M
+- Super League | M
+- Financial Fair Play | M
+- Bottle Job | M
+- Goal-Line Technology | M
+- Angeball | M
+- Scorpion Kick | H
+- Gegenpressing | H
+- False Nine | H
+- Total Football | H
+- Catenaccio | H
+- Inverted Full-Back | H
+- Libero | H
+- Regista | H
+- xG | H
+- Bosman | H
+- Tifo | H
+- Hairdryer Treatment | H
+- Hollywood Ball | H
+
+### Nicknames
+- CR7 | E
+- La Pulga | E
+- GOAT | E
+- The Egyptian King | E
+- The Special One | E
+- Zizou | E
+- Becks | E
+- Goldenballs | E
+- Stevie G | E
+- Fergie | E
+- KDB | E
+- Cold Palmer | E
+- The Gunners | E
+- Red Devils | E
+- The Reds | E
+- The Blues | E
+- The Hammers | E
+- Los Blancos | E
+- Three Lions | E
+- La Roja | E
+- Seleção | E
+- Albiceleste | E
+- Les Bleus | E
+- Die Mannschaft | E
+- Azzurri | E
+- El Fenómeno | M
+- King Kenny | M
+- Kun | M
+- El Niño | M
+- The Normal One | M
+- King Eric | M
+- O Rei | M
+- Der Kaiser | M
+- Ibracadabra | M
+- Dinho | M
+- Gazza | M
+- Wazza | M
+- Super Frank | M
+- Captain, Leader, Legend | M
+- Le Professeur | M
+- Don Carlo | M
+- El Cholo | M
+- Il Capitano | M
+- Baby-Faced Assassin | M
+- Crouchy | M
+- El Pistolero | M
+- Big Sam | M
+- Penaldo | M
+- Poch | M
+- Big Ange | M
+- The Citizens | M
+- Lilywhites | M
+- The Toffees | M
+- The Magpies | M
+- The Villans | M
+- The Eagles | M
+- The Seagulls | M
+- The Cherries | M
+- The Bees | M
+- The Black Cats | M
+- The Peacocks | M
+- The Foxes | M
+- The Saints | M
+- Blaugrana | M
+- The Old Lady | M
+- Rossoneri | M
+- Nerazzurri | M
+- BVB | M
+- Les Parisiens | M
+- The Bhoys | M
+- The Gers | M
+- Oranje | M
+- Atlas Lions | M
+- Super Eagles | M
+- Samurai Blue | M
+- Socceroos | M
+- El Tri | M
+- USMNT | M
+- Tartan Army | M
+- Il Divin Codino | H
+- El Pibe de Oro | H
+- Der Bomber | H
+- Superman | H
+- Er Pupone | H
+- The Non-Flying Dutchman | H
+- El Apache | H
+- The Atomic Ant | H
+- El Matador | H
+- The Cottagers | H
+- Tricky Trees | H
+- The Clarets | H
+- Tractor Boys | H
+- Sky Blues | H
+- The Tigers | H
+- The Canaries | H
+- Los Colchoneros | H
+- Partenopei | H
+- Giallorossi | H
+- FC Hollywood | H
+- Die Werkself | H
+- Les Phocéens | H
+- Dragões | H
+- Os Leões | H
+- Godenzonen | H
+- Cimbom | H
+- Xeneizes | H
+- Los Millonarios | H
+- Mengão | H
+- Verdão | H
+- Peixe | H
+- The Herons | H
+- Knights of Najd | H
+- Black Stars | H
+- Vatreni | H
+- Lions of Teranga | H
+- Pharaohs | H
+- Indomitable Lions | H
+- The Elephants | H
+- La Celeste | H
+
+### Transfers
+- Neymar to PSG | E
+- Mbappé to Real Madrid | E
+- Ronaldo to Real Madrid | E
+- Ronaldo to Al Nassr | E
+- Messi to PSG | E
+- Messi to Inter Miami | E
+- Bellingham to Real Madrid | E
+- Kane to Bayern | E
+- Haaland to Man City | E
+- Mbappé to PSG | M
+- Ronaldo to Juventus | M
+- Ronaldo Back to Man United | M
+- Figo to Real Madrid | M
+- Zidane to Real Madrid | M
+- Kaká to Real Madrid | M
+- Bale to Real Madrid | M
+- Pogba Back to Man United | M
+- Coutinho to Barcelona | M
+- João Félix to Atlético | M
+- Dembélé to Barcelona | M
+- Grealish to Man City | M
+- Lukaku to Chelsea | M
+- Enzo to Chelsea | M
+- Rice to Arsenal | M
+- Caicedo to Chelsea | M
+- Neymar to Al Hilal | M
+- Van Dijk to Liverpool | M
+- Torres to Chelsea | M
+- Andy Carroll to Liverpool | M
+- Wirtz to Liverpool | M
+- Isak to Liverpool | M
+- Trent to Real Madrid | M
+- Rodri to Barcelona | M
+- Lewandowski to Chicago Fire | M
+- Griezmann to Orlando City | M
+- Benzema to Al Ittihad | H
+- Sol Campbell to Arsenal | H
+- Enzo to Man City | H
+- Morgan Rogers to Chelsea | H
+- Elliot Anderson to Man City | H
+- Barcola to Liverpool | H
+- Bruno Guimarães to Arsenal | H
+- Anthony Gordon to Barcelona | H
+
+### Celebrations & Culture
+- Siuuu | E
+- Palmer Shiver | E
+- Haaland Meditation | E
+- Shirt Over Head | E
+- Knee Slide | E
+- EA Sports FC | E
+- Ultimate Team | E
+- Football Manager | E
+- Fantasy Premier League | E
+- Panini Stickers | E
+- Champions League Anthem | E
+- You'll Never Walk Alone | E
+- Football's Coming Home | E
+- Mexican Wave | E
+- Nike | E
+- Adidas | E
+- Puma | E
+- Crouch Robot Dance | M
+- Klinsmann Dive | M
+- Messi Shirt Hold | M
+- Messi Points to the Sky | M
+- Bale Heart Hands | M
+- Mbappé Arms Crossed | M
+- Pogba Dab | M
+- Lingard Dance | M
+- Bebeto Baby Rock | M
+- Shearer Arm Raise | M
+- Rashford Finger to Temple | M
+- Aubameyang Backflip | M
+- Aubameyang Mask | M
+- Hotline Bling Celebration | M
+- Vinícius Corner Flag Dance | M
+- Bellingham Arms Out | M
+- Ronaldinho Hang Loose | M
+- Dele Challenge | M
+- Match of the Day | M
+- eFootball | M
+- Ted Lasso | M
+- Welcome to Wrexham | M
+- All or Nothing | M
+- Goal! The Movie | M
+- Bend It Like Beckham | M
+- Subbuteo | M
+- Golazo | M
+- Glory Glory Man United | M
+- Umbro | M
+- New Balance | M
+- Kappa | M
+- Mercurial | M
+- Predator | M
+- Jabulani | M
+- Fly Emirates | M
+- Spotify Sponsorship | M
+- Roger Milla Dance | H
+- Dentist's Chair | H
+- Cavani Archer | H
+- Take the L | H
+- Tardelli Scream | H
+- Soccer AM | H
+- Super Sunday | H
+- Soccer Saturday | H
+- Sunderland 'Til I Die | H
+- Shaolin Soccer | H
+- Mike Bassett | H
+- Poznań | H
+- Hummel | H
+- Copa Mundial | H
+- Phantom | H
+- Tiempo | H
+- Adidas Telstar | H
+- Chevrolet Shirt | H
+- Rakuten Shirt | H
+
+### Rivalries & Derbies
+- El Clásico | E
+- North London Derby | E
+- Merseyside Derby | E
+- Manchester Derby | E
+- Messi v Ronaldo | E
+- North-West Derby | M
+- Superclásico | M
+- Old Firm | M
+- Derby della Madonnina | M
+- Derby della Capitale | M
+- Der Klassiker | M
+- Le Classique | M
+- Madrid Derby | M
+- Tyne-Wear Derby | M
+- England v Germany | M
+- Argentina v Brazil | M
+- England v Argentina | M
+- Mourinho v Wenger | M
+- Guardiola v Klopp | M
+- Derby d'Italia | H
+- Revierderby | H
+- Seville Derby | H
+- Basque Derby | H
+- Derby della Mole | H
+- Intercontinental Derby | H
+- De Klassieker | H
+- O Clássico | H
+- Lisbon Derby | H
+- Eternal Derby | H
+- Fla-Flu | H
+- West London Derby | H
+- Second City Derby | H
+- M23 Derby | H
+- South Wales Derby | H
+- Steel City Derby | H
+- East Lancashire Derby | H
+- Edinburgh Derby | H
+- Netherlands v Germany | H
