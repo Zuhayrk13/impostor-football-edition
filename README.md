@@ -1,3 +1,34 @@
+# ⚽ Impostor: Football Edition + 🌙 Squad Night
+
+This repo holds two one-phone party apps:
+
+- **Squad Night** (`party/`): 34 party games in one app. Download **[SquadNight.apk](SquadNight.apk)**.
+- **Impostor: Football Edition** (the repo root): the original single game. Download **[ImpostorFC.apk](ImpostorFC.apk)**.
+
+## 🌙 Squad Night
+
+34 pass-and-play games for 2–20 friends on one phone, in six sections:
+
+| Section | Games |
+|---|---|
+| 🕵️ Bluff & Deduction | Impostor (Classic / Close Call, Mr. White), Different Question, The Inside Man, Secret Brief, Shirt Swap, Matchdays, Dressing Room, Fake Fan Artist |
+| 💬 Words & Clues | Echo Chamber, Through Ball, Intercept, Scout Report, VAR Check, Three Halves, Brow Ball |
+| 🔥 Opinions & Debates | Pitch Dial, Team Sheet, Same Page, Blind Draft, Banter Battle, Deadline Day |
+| 🧠 Quiz & Numbers | Fee Fight, Fake Pundit, Matchday Live Quiz, Grid Lock |
+| ⚡ Action & Reflexes | Hot Ball, Steady Hands, Spot Kick, Mime the Moment, Terrace Hum, Snap Scout, Sketch Relay |
+| 🧰 Squad Tools | Fingertip Kick-off, Red Card Roulette |
+
+Most games have a ⚽ Football / 🌍 General / 🎲 Mix theme. Everything works offline. Steady Hands and Brow Ball's tilt mode use the motion sensor, Snap Scout uses the camera, and Terrace Hum's whisper mode uses the microphone (all optional, and the app asks first).
+
+**Code layout:** `party/index.html` loads `data/` (word packs), `js/core.js` (screens, scoring, storage), `js/kit.js` (timers, tilt, drawing, mic), one file per game section in `games/`, then `js/app.js` (home, lobby, settings, game runner). Each game is one `async run(ctx)` function.
+
+**Rebuild the APK** (needs the Android SDK):
+```bash
+cd party/android && gradle assembleRelease && cp app/build/outputs/apk/release/app-release.apk ../../SquadNight.apk
+```
+
+---
+
 # ⚽ Impostor: Football Edition
 
 A one-phone, pass-it-around party game. Everyone gets the same secret football word (a player, club, manager, stadium, moment…) except the **impostor**, who has to bluff their way through.
