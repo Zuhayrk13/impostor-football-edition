@@ -10,7 +10,15 @@ A one-phone, pass-it-around party game. Everyone gets the same secret football w
 3. Go round giving one clue each, discuss, then vote on the impostor.
 4. If caught, the impostor gets one guess at the word. Guess right and they still win.
 
-## Play it on your phone
+## Android app (APK)
+Download **[ImpostorFC.apk](ImpostorFC.apk)** on your Android phone, open it, and allow "Install unknown apps" when asked.
+
+To rebuild it after changing the game (needs the Android SDK):
+```bash
+cd android && gradle assembleRelease && cp app/build/outputs/apk/release/app-release.apk ../ImpostorFC.apk
+```
+
+## Play it on your phone (web version, works on iPhone too)
 It's a web app (PWA). Once it's hosted you can **Add to Home Screen**. It then opens full-screen like a normal app and works offline.
 
 Free hosting with GitHub Pages: repo **Settings → Pages → Deploy from a branch →** pick the branch and `/ (root)` → Save. A minute later it's live at `https://<username>.github.io/impostor-football-edition/`.

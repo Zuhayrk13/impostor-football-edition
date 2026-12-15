@@ -1,0 +1,26 @@
+plugins { id "com.android.application" }
+
+android {
+    namespace "com.impostorfc.app"
+    compileSdk 34
+    defaultConfig {
+        applicationId "com.impostorfc.app"
+        minSdk 24
+        targetSdk 34
+        versionCode 1
+        versionName "1.0"
+    }
+    buildTypes {
+        release { minifyEnabled false; signingConfig signingConfigs.debug }
+    }
+    sourceSets { main { assets.srcDirs += "$buildDir/generated/webassets" } }
+}
+
+// Copy the web game (the repo root) into the APK's assets on every build.
+def copyWeb = tasks.register("copyWebAssets", Copy) {
+    from(rootProject.file("..")) {
+        include "index.html", "style.css", "app.js", "words.js", "icon.svg", "icon-192.png"
+    }
+    into "$buildDir/generated/webassets/www"
+}
+tasks.named("preBuild") { dependsOn copyWeb }
