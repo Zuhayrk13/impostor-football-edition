@@ -1,0 +1,30 @@
+plugins { id "com.android.application" }
+
+android {
+    namespace "com.lakaz.family"
+    compileSdk 34
+    defaultConfig {
+        applicationId "com.lakaz.family"
+        minSdk 24
+        targetSdk 34
+        versionCode 1
+        versionName "1.0"
+    }
+    buildTypes {
+        release { minifyEnabled false; signingConfig signingConfigs.debug }
+    }
+    sourceSets { main { assets.srcDirs += "$buildDir/generated/webassets" } }
+}
+
+// Copy the web app (the family/ folder) into the APK's assets on every build.
+def copyWeb = tasks.register("copyWebAssets", Copy) {
+    from(rootProject.file("..")) {
+        include "index.html", "style.css", "icon.svg", "icon-192.png", "fonts/**", "data/**", "js/**", "games/**"
+    }
+    into "$buildDir/generated/webassets/www"
+}
+tasks.named("preBuild") { dependsOn copyWeb }
+
+dependencies {
+    implementation "androidx.webkit:webkit:1.8.0"
+}

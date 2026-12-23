@@ -1,9 +1,21 @@
 # ⚽ Impostor: Football Edition + 🌙 Squad Night
 
-This repo holds two one-phone party apps:
+This repo holds three one-phone party apps:
 
+- **Lakaz** (`family/`): 38 family games in English, French and Kreol Morisien. Download **[Lakaz.apk](Lakaz.apk)**.
 - **Squad Night** (`party/`): 34 party games in one app. Download **[SquadNight.apk](SquadNight.apk)**.
 - **Impostor: Football Edition** (the repo root): the original single game. Download **[ImpostorFC.apk](ImpostorFC.apk)**.
+
+## 🏠 Lakaz (family edition)
+
+38 pass-and-play games for all ages, no football. Everything (menus, rules, words, questions) is in English, French and Kreol Morisien, and each player can have their own language.
+
+- **Words:** `family/data/words.js`, one per line: `emoji | English | French | Kreol | level | description EN | FR | KR`.
+- **Questions, riddles, dares...:** `family/data/prompts.js`, every text written `"English|French|Kreol"`.
+- **Games:** `family/games/`. Each has illustrated steps (`how`), an example (`ex`) and one `run()` function.
+- **Rebuild the APK:** `cd family/android && gradle assembleRelease && cp app/build/outputs/apk/release/app-release.apk ../../Lakaz.apk`
+
+The Fredoka font is bundled under the SIL Open Font License (`family/fonts/LICENSE.txt`).
 
 ## 🌙 Squad Night
 
