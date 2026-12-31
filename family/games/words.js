@@ -9,14 +9,14 @@
 
   /* one player performs, everybody else guesses; every player gets `rounds` turns */
   async function solo({ o, n, finish }, { deck, render, intro, sub, tilt = false, buttons = [SKIP, GOT] }) {
-    const board = new Board(); let k = 0; const st = U.rnd(n);
+    const board = new Board(), st = U.rnd(n);
     for (let x = 0; x < o.rounds * n; x++) {
       const p = (st + x) % n;
       SN.setStatus(t("Turn {a} of {b}|Tour {a} sur {b}|Tour {a} lor {b}", { a: x + 1, b: o.rounds * n }));
       await ui.msg({ big: `<div class="avatar xl">${SN.players()[p].a}</div>`, title: t(intro, { n: nm(p) }), text: sub, btn: "Ready|Prêt|Pare" });
       if (tilt) await kit.motionPermission();
       await ui.ready();
-      const { log } = await kit.timedCards({ kicker: nm(p), seconds: o.secs, next: () => deck[k++ % deck.length], render, buttons, tilt });
+      const { log } = await kit.timedCards({ kicker: nm(p), seconds: o.secs, next: deck, render, buttons, tilt });
       const got = log.filter(z => z.id === "got").length, snap = board.snapshot(); board.add(p, got);
       await ui.msg({ kicker: nm(p), title: t("{n} found!|{n} trouvés !|Finn gagn {n}!", { n: got }), center: false, html: `<div class="list">${log.map(z => `<div class="li"><span>${z.card.w ? `${z.card.e} ${esc(wt(z.card))}` : t(z.card)}</span><b>${z.id === "got" ? "✅" : "⏭️"}</b></div>`).join("")}</div>${board.html(snap)}`, btn: x < o.rounds * n - 1 ? "Next player|Joueur suivant|Prosin zwer" : "See the winner|Voir le gagnant|Get gagnan" });
     }
@@ -38,7 +38,7 @@
     ],
     ex: "The screen says 🐘 ELEPHANT. The family says \"big, grey, long nose!\" and does the trunk with an arm.|L'écran dit 🐘 ÉLÉPHANT. La famille dit « gros, gris, long nez ! » et fait la trompe avec le bras.|Lekran-la dir 🐘 LELEFAN. Lafami dir \"gro, gri, long nene!\" ek fer enn tronp ar lebra.",
     opts: [{ like: "level", def: 1 }, { ...T.rounds }, "secs", { id: "tilt", label: "Tip the phone to answer|Pencher le téléphone|Pans telefonn-la pou reponn", type: "toggle", def: true }],
-    run: c => solo(c, { deck: U.shuffle(Packs.draw(Packs.pool({ level: c.o.level }), 200, "forehead")), render: big, tilt: c.o.tilt, intro: "{n}, put the phone on your forehead!|{n}, mets le téléphone sur ton front !|{n}, met telefonn-la lor to fron!", sub: "Screen towards the family. Tap \"Ready\", then lift it.|L'écran vers la famille. Touche « Prêt », puis lève-le.|Lekran ver lafami. Tap \"Pare\", apre lev li." })
+    run: c => solo(c, { deck: Packs.pile(Packs.pool({ level: c.o.level }), "forehead"), render: big, tilt: c.o.tilt, intro: "{n}, put the phone on your forehead!|{n}, mets le téléphone sur ton front !|{n}, met telefonn-la lor to fron!", sub: "Screen towards the family. Tap \"Ready\", then lift it.|L'écran vers la famille. Touche « Prêt », puis lève-le.|Lekran ver lafami. Tap \"Pare\", apre lev li." })
   });
 
   /* ================= MIME ================= */
@@ -53,7 +53,7 @@
     ],
     ex: "The card says 🎣 FISHING. Hold a rod, wait, then pull hard!|La carte dit 🎣 PÊCHER. Tiens une canne, attends, puis tire fort !|Kart-la dir 🎣 LAPES. Tini enn gol, atann, apre ris for!",
     opts: [{ ...T.rounds }, "secs"],
-    run: c => solo(c, { deck: U.shuffle([...Packs.draw(Packs.pool({ cats: ["actions"] }), 40, "mime"), ...Packs.draw(Packs.pool({ level: 1, cats: ["animals", "jobs", "sports", "fun", "transport"] }), 40, "mime2")]), render: withDesc, intro: "{n} is the actor|{n} fait le mime|{n} pou mime", sub: "Only the actor looks at the screen. No sounds!|Seul le mime regarde l'écran. Aucun bruit !|Zis sanla ki mime get lekran-la. San tapaz!" })
+    run: c => solo(c, { deck: ((a, b) => () => (U.rnd(2) ? a : b)())(Packs.pile(Packs.pool({ cats: ["actions"] }), "mime"), Packs.pile(Packs.pool({ level: 1, cats: ["animals", "jobs", "sports", "fun", "transport"] }), "mime2")), render: withDesc, intro: "{n} is the actor|{n} fait le mime|{n} pou mime", sub: "Only the actor looks at the screen. No sounds!|Seul le mime regarde l'écran. Aucun bruit !|Zis sanla ki mime get lekran-la. San tapaz!" })
   });
 
   /* ================= HUM ================= */
@@ -67,7 +67,7 @@
     ],
     ex: "The card says \"Happy Birthday\". Hum: mm mm mmm mm mmm mmm!|La carte dit « Joyeux anniversaire ». Fredonne : mm mm mmm mm mmm mmm !|Kart-la dir \"Zwaye laniverser\". Fredonn: mm mm mmm mm mmm mmm!",
     opts: [{ ...T.rounds }, "secs"],
-    run: c => solo(c, { deck: Packs.draw(F.SONGS, F.SONGS.length, "songs"), render: s => `<div class="tc-e">🎵</div><div class="card-target">${t(s)}</div>`, intro: "{n} hums|{n} fredonne|{n} fredonne", sub: "Only the singer looks at the screen.|Seul le chanteur regarde l'écran.|Zis santer-la get lekran-la." })
+    run: c => solo(c, { deck: Packs.pile(F.SONGS, "songs"), render: s => `<div class="tc-e">🎵</div><div class="card-target">${t(s)}</div>`, intro: "{n} hums|{n} fredonne|{n} fredonne", sub: "Only the singer looks at the screen.|Seul le chanteur regarde l'écran.|Zis santer-la get lekran-la." })
   });
 
   /* ================= DON'T SAY IT ================= */
@@ -82,7 +82,7 @@
     ],
     ex: "The word is BEACH. You can't say sand, sea or swim. You can say: \"On Sunday we go there with a picnic!\"|Le mot est PLAGE. Tu ne peux pas dire sable, mer ou nager. Tu peux dire : « Le dimanche on y va avec un pique-nique ! »|Mo-la li LAPLAZ. To pa kapav dir disab, lamer ouswa naze. To kapav dir: \"Dimans nou al laba ar enn piknik!\"",
     opts: ["turns", "secs"],
-    run: c => SN.teamCards(c, { deck: Packs.draw(F.TABOO, F.TABOO.length, "taboo"), intro: "{n} explains the words|{n} fait deviner|{n} fer devine", buttons: [{ id: "foul", label: "🚫", kind: "bad" }, { ...SKIP, label: "⏭️" }, GOT],
+    run: c => SN.teamCards(c, { deck: Packs.pile(F.TABOO, "taboo"), intro: "{n} explains the words|{n} fait deviner|{n} fer devine", buttons: [{ id: "foul", label: "🚫", kind: "bad" }, { ...SKIP, label: "⏭️" }, GOT],
       render: x => `<div class="tc-e">${x[0]}</div><div class="card-target">${t(x[1])}</div><div class="banned">${t(x[2]).split(", ").map(b => `<span>🚫 ${b}</span>`).join("")}</div>` })
   });
 
@@ -98,7 +98,7 @@
       ["🧠", "Listen well! The same words come back.|Écoutez bien ! Les mêmes mots reviennent.|Ekout bien! Mem bann mo-la pou retourne."]
     ],
     ex: "PENGUIN. Round 1: \"a bird that lives on the ice\". Round 2: \"ice\". Round 3: walk like a penguin!|PINGOUIN. Manche 1 : « un oiseau qui vit sur la glace ». Manche 2 : « glace ». Manche 3 : marche comme un pingouin !|PINGWIN. Tour 1: \"enn zwazo ki res lor laglas\". Tour 2: \"laglas\". Tour 3: mars kouma enn pingwin!",
-    opts: ["level", { id: "cards", label: "Number of words|Nombre de mots|Kantite mo", type: "step", min: 10, max: 30, step: 5, def: 15 }, { like: "secs", def: 45 }],
+    opts: ["level", { id: "cards", label: "Number of words|Nombre de mots|Kantite mo", type: "step", min: 10, max: 50, step: 5, def: 20 }, { like: "secs", def: 45 }],
     async run({ o, finish }) {
       const teams = await SN.makeTeams(2), sc = [0, 0], ptr = [0, 0], deck = Packs.draw(Packs.pool({ level: o.level }), o.cards, "three"); let x = U.rnd(2);
       const PH = [["🗣️", "Explain!|Explique !|Esplike!", "Say anything except the word.|Dis tout sauf le mot.|Dir tou exsepte mo-la."], ["☝️", "Only ONE word!|UN SEUL mot !|ENN SEL mo!", "Choose your word well.|Choisis bien ton mot.|Swazir to mo bien."], ["🎭", "Mime!|Mime !|Mime!", "No talking, no noise.|Sans parler, sans bruit.|San koze, san tapaz."]];
@@ -160,17 +160,18 @@
     id: "treasure", e: "🗺️", sec: "words", min: 4, max: 14, mins: 15,
     name: "Treasure Words|Les mots trésor|Mo trezor", tag: "One clue to find many words.|Un indice pour trouver plusieurs mots.|Enn indis pou trouv plizir mo.",
     how: [
-      ["👥", "Two teams, each with a <b>captain</b>. There are 16 words on the screen.|Deux équipes, chacune a un <b>capitaine</b>. Il y a 16 mots à l'écran.|De lekip, sakenn ena enn <b>kapitenn</b>. Ena 16 mo lor lekran-la."],
+      ["👥", "Two teams, each with a <b>captain</b>. The screen is full of words.|Deux équipes, chacune a un <b>capitaine</b>. L'écran est plein de mots.|De lekip, sakenn ena enn <b>kapitenn</b>. Lekran-la plin ar mo."],
       ["🔑", "Only the captains look at the secret colours (hold the button).|Seuls les capitaines regardent les couleurs secrètes (garde le bouton appuyé).|Zis bann kapitenn get bann kouler sekre (gard to ledwa lor bouton-la)."],
       ["🗣️", "The captain says <b>one word and a number</b>. The team taps the words that match.|Le capitaine dit <b>un mot et un nombre</b>. L'équipe touche les mots qui vont avec.|Kapitenn-la dir <b>enn mo ek enn nomb</b>. Lekip-la tap bann mo ki al ansam."],
       ["🔁", "Wrong colour? Your turn stops. Tap twice on a word to open it.|Mauvaise couleur ? Ton tour s'arrête. Touche un mot deux fois pour l'ouvrir.|Pa bon kouler? To tour arete. Tap de fwa lor enn mo pou ouver li."],
       ["🦈", "Don't open the <b>shark</b>: you lose straight away! First team to find all its words wins.|N'ouvrez pas le <b>requin</b> : vous perdez tout de suite ! La première équipe qui trouve tous ses mots gagne.|Pa ouver <b>rekin-la</b>: zot perdi toutswit! Premie lekip ki trouv tou so bann mo gagne."]
     ],
     ex: "Your words are FISH, CRAB and BANANA. Say \"sea, 2\": your team looks for two words about the sea.|Tes mots sont POISSON, CRABE et BANANE. Dis « mer, 2 » : ton équipe cherche deux mots de la mer.|To bann mo se PWASON, KRAB ek BANANN. Dir \"lamer, 2\": to lekip rod de mo lor lamer.",
-    opts: [{ like: "level", def: 2 }],
+    opts: [{ like: "level", def: 2 }, { id: "size", label: "Words on the board|Mots sur la grille|Mo lor griy-la", type: "choice", def: 16, choices: [[16, "16"], [20, "20"], [24, "24"]] }],
     async run({ o, finish }) {
-      const teams = await SN.makeTeams(2), first = U.rnd(2), words = Packs.draw(Packs.pool({ level: o.level }), 16, "treasure");
-      const key = U.shuffle([...Array(6).fill(first), ...Array(5).fill(1 - first), ...Array(4).fill(2), 3]), open = Array(16).fill(false), COL = [teams[0].color, teams[1].color, "#b9a98a", "#17323a"];
+      const S = o.size, half = { 16: 5, 20: 6, 24: 8 }[S];
+      const teams = await SN.makeTeams(2), first = U.rnd(2), words = Packs.draw(Packs.pool({ level: o.level }), S, "treasure");
+      const key = U.shuffle([...Array(half + 1).fill(first), ...Array(half).fill(1 - first), ...Array(S - 2 * half - 2).fill(2), 3]), open = Array(S).fill(false), COL = [teams[0].color, teams[1].color, "#b9a98a", "#17323a"];
       let turn = first, armed = -1, win = -1, shark = false; const left = x => key.filter((k, i) => k === x && !open[i]).length, cap = teams.map(x => U.pick(x.members));
       await ui.msg({ big: "🔑", title: "The captains|Les capitaines|Bann kapitenn", html: `<div class="teams">${teams.map((x, i) => `<div class="team" style="--tc:${x.color}"><h3>${x.label}</h3>${nm(cap[i])}</div>`).join("")}</div>`, text: "Captains sit together and look at the colours first.|Les capitaines s'assoient ensemble et regardent d'abord les couleurs.|Bann kapitenn asiz ansam ek get bann kouler avan." });
       await ui.view({ cls: "tb", body: `<div id="top"></div><div class="tb-grid" id="grid"></div><button class="btn ghost hold" id="peek">🔑 ${t("Captains: hold to see the colours|Capitaines : appuyez pour voir les couleurs|Kapitenn: peze pou trouv bann kouler")}</button>`, foot: `<button class="btn" id="end">${t("We stop here, next team|On s'arrête, équipe suivante|Nou arete la, lekip swivan")}</button>` }, (root, done) => {
@@ -247,7 +248,7 @@
     ],
     ex: "Row \"Animals\", letter S: snake, serpent, singe or... sat! All good.|Ligne « Animaux », lettre S : serpent, singe, snake ou... sat ! Tout est bon.|Lalign \"Zanimo\", let S: sat, serpan, snake ouswa singe! Tou korek.",
     async run({ finish }) {
-      const teams = await SN.makeTeams(2), ROWS = [["🦁", "Animals|Animaux|Zanimo"], ["🍛", "Food|À manger|Manze"], ["🏠", "In the house|À la maison|Dan lakaz"], ["🧒", "First names|Prénoms|Prenon"], ["🌍", "Places|Lieux|Plas"], ["👷", "Jobs|Métiers|Metie"], ["👕", "To wear|À porter|Pou mete"], ["🌴", "In nature|Dans la nature|Dan lanatir"], ["🏖️", "At the beach|À la plage|Laplaz"], ["🎉", "At a party|À une fête|Dan enn fet"], ["🏫", "At school|À l'école|Dan lekol"], ["🍳", "In the kitchen|Dans la cuisine|Dan lakwizinn"], ["🎨", "Things of any colour|N'importe quel objet|Ninport ki zafer"], ["🏅", "Sports and games|Sports et jeux|Spor ek zwe"]];
+      const teams = await SN.makeTeams(2), ROWS = [["🦁", "Animals|Animaux|Zanimo"], ["🍛", "Food|À manger|Manze"], ["🏠", "In the house|À la maison|Dan lakaz"], ["🧒", "First names|Prénoms|Prenon"], ["🌍", "Places|Lieux|Plas"], ["👷", "Jobs|Métiers|Metie"], ["👕", "To wear|À porter|Pou mete"], ["🌴", "In nature|Dans la nature|Dan lanatir"], ["🏖️", "At the beach|À la plage|Laplaz"], ["🎉", "At a party|À une fête|Dan enn fet"], ["🏫", "At school|À l'école|Dan lekol"], ["🍳", "In the kitchen|Dans la cuisine|Dan lakwizinn"], ["🎨", "Things of any colour|N'importe quel objet|Ninport ki zafer"], ["🏅", "Sports and games|Sports et jeux|Spor ek zwe"], ["🚗", "In the street|Dans la rue|Dan lari"], ["🧒", "What children love|Ce que les enfants aiment|Seki zanfan kontan"], ["🍬", "Sweet things|Choses sucrées|Zafer dou"], ["🐟", "In the sea|Dans la mer|Dan lamer"], ["🎬", "Films and heroes|Films et héros|Fim ek ero"], ["🎵", "Songs and singers|Chansons et chanteurs|Sante ek santer"], ["🏃", "Things we do (verbs)|Actions (verbes)|Aksion"], ["🥕", "Fruit and vegetables|Fruits et légumes|Fri ek legim"], ["🛍️", "Things you can buy|Choses qu'on achète|Zafer ki nou aste"], ["😀", "Feelings or qualities|Émotions ou qualités|Santiman ouswa kalite"]];
       const rows = U.sample(ROWS, 3), cols = U.sample([..."ABCDFGLMPRST"], 3), own = Array(9).fill(-1), LINES = [[0, 1, 2], [3, 4, 5], [6, 7, 8], [0, 3, 6], [1, 4, 7], [2, 5, 8], [0, 4, 8], [2, 4, 6]]; let x = U.rnd(2), win = -1;
       const cnt = v => own.filter(k => k === v).length;
       while (win < 0 && own.includes(-1)) {

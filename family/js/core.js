@@ -417,13 +417,17 @@
     draw(list, n, key) {
       const id = x => x.w ? x.w[0] : typeof x === "string" ? x : x.slice(0, 2).join("~");
       const all = Store.get("used", {}); let used = new Set(all[key] || []);
-      let fresh = list.filter(x => !used.has(id(x)));
-      if (fresh.length < n) { used = new Set(); fresh = list.slice(); }
-      const got = U.sample(fresh, Math.min(n, fresh.length));
+      const fresh = U.shuffle(list.filter(x => !used.has(id(x))));
+      let got = fresh.slice(0, n);
+      if (got.length < n) { // everything has been seen: finish the leftovers, then start the pile again
+        used = new Set(); got = got.concat(U.sample(list.filter(x => !got.includes(x)), n - got.length));
+      }
       got.forEach(x => used.add(id(x)));
       all[key] = [...used]; Store.set("used", all);
       return got;
-    }
+    },
+    /* endless pile of cards: each one is remembered only when it is really shown, so the next game carries on with new ones */
+    pile: (list, key) => () => Packs.draw(list, 1, key)[0]
   };
 
   /* ---------------- teams ---------------- */

@@ -136,8 +136,7 @@
 
   /* two-team card round used by several games: the giver changes every turn */
   SN.teamCards = async function ({ o, finish }, { deck, render, buttons, intro, tilt = false, ready }) {
-    const teams = await SN.makeTeams(2), sc = [0, 0], ptr = [0, 0]; let k = 0;
-    const next = () => deck[k++ % deck.length];
+    const teams = await SN.makeTeams(2), sc = [0, 0], ptr = [0, 0], next = deck;
     for (let turn = 0; turn < o.turns * 2; turn++) {
       const x = turn % 2, m = teams[x].members, giver = m[ptr[x]++ % m.length];
       SN.setStatus(t("Turn {a} of {b}|Tour {a} sur {b}|Tour {a} lor {b}", { a: Math.floor(turn / 2) + 1, b: o.turns }));

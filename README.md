@@ -11,7 +11,7 @@ This repo holds three one-phone party apps:
 38 pass-and-play games for all ages, no football. Everything (menus, rules, words, questions) is in English, French and Kreol Morisien, and each player can have their own language.
 
 - **Words:** `family/data/words.js`, one per line: `emoji | English | French | Kreol | level | description EN | FR | KR`.
-- **Questions, riddles, dares...:** `family/data/prompts.js` and `prompts2.js`, every text written `"English|French|Kreol"`.
+- **Questions, riddles, dares...:** `family/data/prompts.js`, `prompts2.js` and `teams.js` (team games), every text written `"English|French|Kreol"`.
 - **Games:** `family/games/`. Each has illustrated steps (`how`), an example (`ex`) and one `run()` function.
 - **Rebuild the APK:** `cd family/android && gradle assembleRelease && cp app/build/outputs/apk/release/app-release.apk ../../Lakaz.apk`
 

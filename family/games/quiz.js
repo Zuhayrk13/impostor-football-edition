@@ -6,7 +6,7 @@
   const F = window.FAMILY, esc = U.esc, all = n => U.range(n);
   const round = (r, m) => SN.setStatus(t("Question {r} of {n}|Question {r} sur {n}|Kestion {r} lor {n}", { r, n: m }));
   const NEXT = "Next|Suivant|Swivan", END = "See the winner|Voir le gagnant|Get gagnan";
-  const QN = { id: "q", label: "Number of questions|Nombre de questions|Kantite kestion", type: "step", min: 5, max: 20, def: 10 };
+  const QN = { id: "q", label: "Number of questions|Nombre de questions|Kantite kestion", type: "step", min: 5, max: 30, def: 10 };
   const say = `<button class="read" id="say">🔊</button>`;
   const wireSay = (root, x) => { const b = root.querySelector("#say"); if (b) b.onclick = () => SN.speak(t(x)); };
 

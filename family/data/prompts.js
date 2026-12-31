@@ -92,7 +92,7 @@ window.FAMILY = {
     ["🧊", "Fridge|Frigo|Frizider", "Cold, Food, Kitchen|Froid, Nourriture, Cuisine|Fre, Manze, Lakwizinn"],
     ["📺", "Television|Télévision|Televizion", "Watch, Screen, Film|Regarder, Écran, Film|Get, Lekran, Fim"],
     ["🍞", "Bread|Pain|Dipin", "Butter, Baker, Eat|Beurre, Boulanger, Manger|Diber, Boulanze, Manze"],
-    ["🎤", "Singing|Chanter|Sante", "Song, Voice, Music|Chanson, Voix, Musique|Sante, Lavwa, Lamizik"],
+    ["🎤", "Singing|Chanter|Sante", "Song, Voice, Music|Chanson, Voix, Musique|Parol, Lavwa, Lamizik"],
     ["🪔", "Divali|Divali|Divali", "Light, Lamp, Cake|Lumière, Lampe, Gâteau|Lalimier, Lalanp, Gato"],
     ["🦟", "Mosquito|Moustique|Moustik", "Bite, Night, Insect|Piquer, Nuit, Insecte|Pike, Lanwit, Insek"]
   ],
