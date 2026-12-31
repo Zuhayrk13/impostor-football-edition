@@ -21,7 +21,7 @@
     opts: [{ id: "pairs", label: "Pairs|Paires|Per", type: "choice", def: 8, choices: [[6, "6 🧸"], [8, "8"], [10, "10"], [12, "12 🧠"]] },
       { id: "mode", label: "Cards|Cartes|Kart", type: "choice", def: "p", choices: [["p", "🐢 + 🐢"], ["k", "🐢 + Kreol"], ["f", "🐢 + Français"], ["e", "🐢 + English"]] }],
     async run({ o, n, finish }) {
-      const li = { k: 2, f: 1, e: 0 }[o.mode], ws = Packs.draw(Packs.pool({ level: 1, cats: ["animals", "food", "home", "transport", "clothes"] }).filter(w => w.w.every(x => x.length <= 10)), o.pairs, "memory");
+      const li = { k: 2, f: 1, e: 0 }[o.mode], ws = SN.uniq(Packs.draw(SN.uniq(U.shuffle(Packs.pool({ level: 1, cats: ["animals", "food", "home", "transport", "clothes", "nature", "fun"] }).filter(w => w.w.every(x => x.length <= 10)))), o.pairs, "memory"));
       const cards = U.shuffle(ws.flatMap((w, i) => [{ i, h: `<i>${w.e}</i>` }, { i, h: li == null ? `<i>${w.e}</i>` : `<span>${esc(w.w[li])}</span>` }])), board = new Board(), done = new Set(); let p = U.rnd(n);
       await ui.view({ cls: "mem", body: `<div class="turn" id="who"></div><div class="mem-grid c${o.pairs > 8 ? 5 - (o.pairs === 12) : 4}">${cards.map((c, k) => `<button class="mc" data-k="${k}" aria-label="${k + 1}"><span class="mc-in"><span class="mc-b"></span><span class="mc-f">${c.h}</span></span></button>`).join("")}</div><div class="mini-sc" id="sc"></div>` }, (root, end) => {
         const el = [...root.querySelectorAll(".mc")]; let up = [], busy = false;
@@ -72,7 +72,11 @@
   });
 
   /* ================= HIDE AND SEEK ================= */
-  const SPOT = [["🛏️", "Under the bed|Sous le lit|Anba lili"], ["🚪", "Behind the door|Derrière la porte|Deryer laport"], ["🛁", "In the bath|Dans la baignoire|Dan bin"], ["🛋️", "Behind the sofa|Derrière le canapé|Deryer kanape"], ["🧺", "In the laundry basket|Dans le panier à linge|Dan panie linz"], ["🌳", "Behind the tree|Derrière l'arbre|Deryer pie"], ["🚗", "In the car|Dans la voiture|Dan loto"], ["🧥", "In the wardrobe|Dans l'armoire|Dan larmwar"], ["🍽️", "Under the table|Sous la table|Anba latab"]];
+  const MAPS = [[["🛏️", "Under the bed|Sous le lit|Anba lili"], ["🚪", "Behind the door|Derrière la porte|Deryer laport"], ["🛁", "In the bath|Dans la baignoire|Dan bin"], ["🛋️", "Behind the sofa|Derrière le canapé|Deryer kanape"], ["🧺", "In the laundry basket|Dans le panier à linge|Dan panie linz"], ["🌳", "Behind the tree|Derrière l'arbre|Deryer pie"], ["🚗", "In the car|Dans la voiture|Dan loto"], ["🧥", "In the wardrobe|Dans l'armoire|Dan larmwar"], ["🍽️", "Under the table|Sous la table|Anba latab"]],
+    [["🌴", "Behind the coconut tree|Derrière le cocotier|Deryer kokotie"], ["⛵", "In the boat|Dans le bateau|Dan bato"], ["☂️", "Under the umbrella|Sous le parasol|Anba parasol"], ["🏰", "Behind the sand castle|Derrière le château de sable|Deryer sato disab"], ["🪨", "Behind the rock|Derrière le rocher|Deryer ros"], ["🌊", "In the waves|Dans les vagues|Dan bann vag"], ["🧺", "Behind the picnic|Derrière le pique-nique|Deryer piknik"], ["🍦", "Behind the ice cream seller|Derrière le marchand de glaces|Deryer marsan sorbe"], ["🚗", "In the car|Dans la voiture|Dan loto"]],
+    [["🚪", "Behind the door|Derrière la porte|Deryer laport"], ["📚", "Behind the books|Derrière les livres|Deryer bann liv"], ["🪑", "Under the desk|Sous le bureau|Anba biro"], ["🌳", "Behind the big tree|Derrière le grand arbre|Deryer gran pie"], ["🚌", "In the school bus|Dans le bus scolaire|Dan bis lekol"], ["🚽", "In the toilets|Dans les toilettes|Dan twalet"], ["🧥", "Behind the coats|Derrière les manteaux|Deryer bann manto"], ["⚽", "Behind the goal|Derrière le but|Deryer gol"], ["🍱", "In the canteen|À la cantine|Dan lakantinn"]],
+    [["🛒", "In a trolley|Dans un caddie|Dan enn saryo"], ["🍉", "Behind the watermelons|Derrière les pastèques|Deryer bann melondo"], ["🐟", "Behind the fish|Derrière le poisson|Deryer pwason"], ["🧅", "Under the onions|Sous les oignons|Anba zwayon"], ["👗", "Behind the dresses|Derrière les robes|Deryer bann rob"], ["🚚", "In the lorry|Dans le camion|Dan kamion"], ["🧺", "In a basket|Dans un panier|Dan enn panie"], ["🌶️", "Behind the chillies|Derrière les piments|Deryer bann piman"], ["🥖", "Behind the bread|Derrière le pain|Deryer dipin"]]];
+  const WHERE = [["🏠", "in the house|dans la maison|dan lakaz"], ["🏖️", "at the beach|à la plage|lor laplaz"], ["🏫", "at school|à l'école|dan lekol"], ["🛒", "at the market|au bazar|dan bazar"]];
   G.push({
     id: "hide", e: "🙈", sec: "action", min: 2, max: 12, mins: 5, kid: true, fresh: true,
     name: "Hide and Seek|Cache-cache|Kasiet", tag: "Hide in the phone's house!|Cache-toi dans la maison du téléphone !|Kasiet dan lakaz telefonn-la!",
@@ -87,11 +91,11 @@
     async run({ o, n, finish }) {
       const board = new Board(), st = U.rnd(n);
       for (let r = 0; r < o.rounds * n; r++) {
-        const h = (st + r) % n, seek = all(n - 1).map(k => (h + 1 + k) % n);
+        const mp = r % MAPS.length, SPOT = MAPS[mp], h = (st + r) % n, seek = all(n - 1).map(k => (h + 1 + k) % n);
         SN.setStatus(t("Turn {a} of {b}|Tour {a} sur {b}|Tour {a} lor {b}", { a: r + 1, b: o.rounds * n }));
-        const at = +await ui.secret(h, () => ui.choose({ kicker: nm(h), title: "Where do you hide?|Où te caches-tu ?|Kot to kasiet?", cols: 3, options: SPOT.map((s, i) => ({ id: String(i), emoji: s[0], label: s[1], cls: "spot" })) }));
+        const at = +await ui.secret(h, () => ui.choose({ kicker: nm(h), title: t("You hide {w}. Where?|Tu te caches {w}. Où ?|To kasiet {w}. Kot sa?", { w: t(WHERE[mp][1]) }), cols: 3, options: SPOT.map((s, i) => ({ id: String(i), emoji: s[0], label: s[1], cls: "spot" })) }));
         const gone = new Set(); let found = -1; const looks = Math.min(6, Math.max(4, seek.length));
-        await ui.msg({ big: "🔍", title: "8, 9, 10... here we come!|8, 9, 10... on arrive !|8, 9, 10... nou vini!", text: t("{n} is hiding. You can look in {k} places.|{n} se cache. Vous pouvez regarder {k} endroits.|{n} pe kasiet. Zot kapav get {k} plas.", { n: nm(h), k: looks }) });
+        await ui.msg({ big: WHERE[mp][0], title: "8, 9, 10... here we come!|8, 9, 10... on arrive !|8, 9, 10... nou vini!", text: t("{n} is hiding. You can look in {k} places.|{n} se cache. Vous pouvez regarder {k} endroits.|{n} pe kasiet. Zot kapav get {k} plas.", { n: nm(h), k: looks }) });
         for (let k = 0; k < looks && found < 0; k++) {
           const p = seek[k % seek.length];
           const x = +await ui.choose({ kicker: `🔍 ${k + 1} / ${looks}`, title: t("{n}, where do you look?|{n}, où regardes-tu ?|{n}, kot to gete?", { n: nm(p) }), cols: 3, options: SPOT.map((s, i) => ({ id: String(i), emoji: gone.has(i) ? "💨" : s[0], label: s[1], cls: "spot", disabled: gone.has(i) })) });

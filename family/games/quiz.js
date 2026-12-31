@@ -46,10 +46,10 @@
     ex: "🐢 In Kreol, is it \"kourpa\", \"torti\" or \"zako\"? It's torti!|🐢 En kreol, c'est « kourpa », « torti » ou « zako » ? C'est torti !|🐢 An Kreol, eski li \"kourpa\", \"torti\" ouswa \"zako\"? Li torti!",
     opts: [{ id: "to", label: "We are learning|On apprend|Nou pe aprann", type: "choice", def: 2, choices: [[2, "Kreol"], [1, "Français"], [0, "English"]] }, { like: "level", def: 1 }, { like: "rounds", def: 4, label: "Questions for each person|Questions par personne|Kestion pou sakenn" }],
     async run({ o, n, finish }) {
-      const board = new Board(), m = o.rounds * n, st = U.rnd(n), pool = Packs.pool({ level: o.level }).filter(w => w.cat.id !== "actions");
-      const langName = ["English|anglais|Angle", "French|français|Franse", "Kreol|kreol|Kreol"][o.to], from = o.to === L.app ? (o.to + 1) % 3 : L.app;
+      const board = new Board(), m = o.rounds * n, st = U.rnd(n), pool = Packs.pool({ level: o.level }).filter(w => !["actions", "stories", "mauritius"].includes(w.cat.id));
+      const langName = ["English|anglais|Angle", "French|français|Franse", "Kreol|kreol|Kreol"][o.to], from = o.to === L.app ? (o.to + 1) % 3 : L.app, ask = pool.filter(w => w.w[from] !== w.w[o.to]);
       for (let k = 0; k < m; k++) {
-        const p = (st + k) % n, w = Packs.draw(pool, 1, "learn" + o.to)[0]; round(k + 1, m);
+        const p = (st + k) % n, w = Packs.draw(ask, 1, "learn" + o.to)[0]; round(k + 1, m);
         const near = pool.filter(x => x.cat === w.cat && x.w[o.to] !== w.w[o.to]), opts = U.shuffle([w, ...U.sample(near, 3)]);
         const pick = opts[+await ui.choose({ kicker: nm(p), title: t("How do you say it in {l}?|Comment dit-on en {l} ?|Kouma dir li an {l}?", { l: t(langName) }), html: `<div class="show"><div class="wc"><div class="wc-e">${w.e}</div><div class="wc-w">${esc(w.w[from])}</div></div></div>`, cols: 2, options: opts.map((x, i) => ({ id: String(i), label: esc(x.w[o.to]), cls: "big" })) })];
         const ok = pick === w; if (ok) { board.add(p); SFX.good(); } else SFX.bad();

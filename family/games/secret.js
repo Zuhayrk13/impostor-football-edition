@@ -32,7 +32,7 @@
         const near = U.pick(Packs.pool({ level: o.level, cats: [w.cat.id] }).filter(x => x !== w));
         const imps = U.sample(all(n), o.imps), bad = i => imps.includes(i);
         for (const i of all(n)) await ui.secret(i, () => ui.reveal({
-          kicker: nm(i), danger: bad(i) && o.mode === "none",
+          kicker: nm(i),
           html: bad(i) && o.mode === "none"
             ? role("🕵️", "You are the impostor!|Tu es l'imposteur !|To mem inposter!", o.hint ? t("Pretend you know the word. Help: it is in \"{c}\".|Fais semblant de connaître le mot. Aide : c'est dans « {c} ».|Fer kouma dir to konn mo-la. Led: li dan \"{c}\".", { c: w.cat.e + " " + t(w.cat.name) }) : "Pretend you know the word. Listen to the others!|Fais semblant de connaître le mot. Écoute les autres !|Fer kouma dir to konn mo-la. Ekout lezot!")
             : wordCard(bad(i) ? near : w, { top: "Your secret word|Ton mot secret|To mo sekre" })
@@ -175,7 +175,7 @@
     async run({ o, n, finish }) {
       const board = new Board(), pool = Packs.pool({ level: 1, cats: ["animals"] }); let p = U.rnd(n);
       while (Math.max(...board.pts) < o.goal) {
-        const q = (p + 1) % n, set = U.sample(pool, 6), w = set[0], opts = U.shuffle(set);
+        const q = (p + 1) % n, set = SN.uniq(U.shuffle(pool)).slice(0, 6), w = set[0], opts = U.shuffle(set);
         SN.setStatus("");
         const claim = await ui.secret(p, async () => {
           await ui.reveal({ kicker: nm(p), html: wordCard(w, { desc: false, top: "Your animal|Ton animal|To zanimo" }) });
@@ -208,7 +208,7 @@
     async run({ n, finish }) {
       const nb = n <= 6 ? 2 : n <= 9 ? 3 : 4, bad = U.sample(all(n), nb), isB = i => bad.includes(i), hist = [];
       let chef = U.rnd(n);
-      for (const i of all(n)) await ui.secret(i, () => ui.reveal({ kicker: nm(i), danger: isB(i), html: isB(i) ? role("😈", "You are a naughty cook!|Tu es un coquin !|To enn kokin!", t("Spoil 3 cakes without being caught. Your friends: {f}|Gâche 3 gâteaux sans te faire prendre. Tes amis : {f}|Gat 3 gato san ki zot trap twa. To kamarad: {f}", { f: bad.filter(x => x !== i).map(nm).join(" ") })) : role("👩‍🍳", "You are a good cook|Tu es un bon cuisinier|To enn bon kwizinnie", "Help to bake 3 good cakes. Find the naughty cooks!|Aide à réussir 3 gâteaux. Trouve les coquins !|Ed pou resi 3 gato. Trouv bann kokin-la!") }));
+      for (const i of all(n)) await ui.secret(i, () => ui.reveal({ kicker: nm(i), html: isB(i) ? role("😈", "You are a naughty cook!|Tu es un coquin !|To enn kokin!", t("Spoil 3 cakes without being caught. Your friends: {f}|Gâche 3 gâteaux sans te faire prendre. Tes amis : {f}|Gat 3 gato san ki zot trap twa. To kamarad: {f}", { f: bad.filter(x => x !== i).map(nm).join(" ") })) : role("👩‍🍳", "You are a good cook|Tu es un bon cuisinier|To enn bon kwizinnie", "Help to bake 3 good cakes. Find the naughty cooks!|Aide à réussir 3 gâteaux. Trouve les coquins !|Ed pou resi 3 gato. Trouv bann kokin-la!") }));
       const strip = () => `<div class="cakes">${all(5).map(k => `<span class="${hist[k] == null ? "" : hist[k] ? "ok" : "no"}">${hist[k] == null ? k + 1 : hist[k] ? "🎂" : "🤢"}</span>`).join("")}</div>`;
       const count = v => hist.filter(x => x === v).length;
       while (count(true) < 3 && count(false) < 3) {
@@ -230,48 +230,75 @@
     }
   });
 
-  /* ================= FOX IN THE HENHOUSE ================= */
+  /* ================= FOX IN THE HENHOUSE =================
+     Nobody is ever told who a fox is. At night every role goes through the same three screens
+     (hold-to-look card, "tap one person", hold-to-look card), so neither the screen nor the time taken gives a role away. */
   G.push({
     id: "fox", e: "🦊", sec: "secret", min: 5, max: 16, mins: 20,
     name: "The Fox in the Henhouse|Le renard dans le poulailler|Renar dan poulaye", tag: "Night falls. A chicken disappears...|La nuit tombe. Une poule disparaît...|Lanwit tonbe. Enn poul disparet...",
     how: [
       ["🐔", "Everyone gets a secret role. Most are <b>chickens</b>. One or more is a <b>fox</b>!|Chacun reçoit un rôle secret. La plupart sont des <b>poules</b>. Il y a un ou plusieurs <b>renards</b> !|Sakenn gagn enn rol sekre. Laplipar zot <b>poul</b>. Ena enn ou plizir <b>renar</b>!"],
-      ["🌙", "<b>Night:</b> pass the phone. The fox chooses a chicken to catch.|<b>La nuit :</b> faites passer le téléphone. Le renard choisit une poule à attraper.|<b>Lanwit:</b> pas telefonn-la. Renar-la swazir enn poul pou trape."],
-      ["🐶", "The <b>dog</b> protects someone. The <b>owl</b> can discover who is a fox.|Le <b>chien</b> protège quelqu'un. Le <b>hibou</b> peut découvrir qui est un renard.|<b>Lisien</b> protez enn dimounn. <b>Ibou</b> kapav dekouver kisannla renar."],
-      ["☀️", "<b>Day:</b> the phone says who is gone. Talk, then vote to chase someone away.|<b>Le jour :</b> le téléphone dit qui a disparu. Discutez, puis votez pour chasser quelqu'un.|<b>Lizour:</b> telefonn-la dir kisannla finn disparet. Koz ansam, apre vote pou pouse enn dimounn."],
-      ["🏆", "The chickens win when all the foxes are gone. Out of the game? Stay quiet and enjoy!|Les poules gagnent quand tous les renards sont partis. Éliminé ? Reste silencieux et profite !|Bann poul gagne kan tou renar finn ale. To finn sorti? Res trankil ek get zwe-la!"]
+      ["🌙", "<b>Night:</b> pass the phone. Everyone taps one person. Only the fox's tap catches a chicken!|<b>La nuit :</b> faites passer le téléphone. Chacun touche une personne. Seul le renard attrape une poule !|<b>Lanwit:</b> pas telefonn-la. Sakenn tap lor enn dimounn. Zis renar-la trap enn poul!"],
+      ["🐶", "The <b>dog</b> protects someone each night, but is never told if it worked.|Le <b>chien</b> protège quelqu'un chaque nuit, mais on ne lui dit jamais si ça a marché.|<b>Lisien-la</b> protez enn dimounn sak aswar, me zame li kone si li finn marse."],
+      ["🦉", "The <b>owl</b> gets one small clue: is there a fox <b>among two people</b>? It never knows which one.|Le <b>hibou</b> reçoit un petit indice : y a-t-il un renard <b>parmi deux personnes</b> ? Il ne sait jamais lequel.|<b>Ibou-la</b> gagn enn ti indis: eski ena enn renar <b>parmi de dimounn</b>? Zame li kone kisannla."],
+      ["☀️", "<b>Day:</b> the phone says who is gone. Talk, then vote to chase someone away. The chickens win when all the foxes are gone!|<b>Le jour :</b> le téléphone dit qui a disparu. Discutez, puis votez pour chasser quelqu'un. Les poules gagnent quand tous les renards sont partis !|<b>Lizour:</b> telefonn-la dir kisannla finn disparet. Koz ansam, apre vote pou pouse enn dimounn. Bann poul gagne kan tou renar finn ale!"]
     ],
-    ex: "\"I'm just a chicken!\" says Dad, but he looks nervous... Vote for him?|« Moi, je suis une poule ! » dit Papa, mais il a l'air nerveux... On vote contre lui ?|\"Mo zis enn poul mwa!\" Papa dir, me li paret nerve... Eski nou vot kont li?",
-    opts: [{ id: "mins", label: "Time to talk|Temps de discussion|Letan pou koze", type: "step", min: 1, max: 6, def: 2, unit: " min" }, { id: "voice", label: "The phone speaks|Le téléphone parle|Telefonn-la koze", type: "toggle", def: true }],
+    ex: "The owl says: \"There is a fox: it's Dad or Mum!\" But is it really the owl... or a fox pretending?|Le hibou dit : « Il y a un renard : c'est Papa ou Maman ! » Mais est-ce vraiment le hibou... ou un renard qui ment ?|Ibou-la dir: \"Ena enn renar: li Papa ouswa Mama!\" Me eski vremem ibou sa... ouswa enn renar ki pe koz manti?",
+    opts: [{ id: "mins", label: "Time to talk|Temps de discussion|Letan pou koze", type: "step", min: 1, max: 6, def: 2, unit: " min" },
+      { id: "owl", label: "Play with the owl|Jouer avec le hibou|Zwe ar ibou", sub: "Without the owl, nobody gets a clue|Sans le hibou, personne n'a d'indice|San ibou, personn pa gagn indis", type: "toggle", def: true },
+      { id: "voice", label: "The phone speaks|Le téléphone parle|Telefonn-la koze", type: "toggle", def: true }],
     async run({ o, n, finish }) {
-      const nf = n <= 6 ? 1 : n <= 11 ? 2 : 3, ord = U.shuffle(all(n)), foxes = ord.slice(0, nf), dog = ord[nf], owl = ord[nf + 1];
-      const isF = i => foxes.includes(i), alive = new Set(all(n)); let lastDog = -1;
+      const nf = n <= 6 ? 1 : n <= 11 ? 2 : 3, ord = U.shuffle(all(n)), foxes = ord.slice(0, nf), dog = ord[nf], owl = o.owl ? ord[nf + 1] : -1;
+      const isF = i => foxes.includes(i), alive = new Set(all(n)), seen = new Set(); let looks = n > 8 ? 2 : 1;
       const NAME = { f: ["🦊", "Fox|Renard|Renar"], d: ["🐶", "Dog|Chien|Lisien"], o: ["🦉", "Owl|Hibou|Ibou"], c: ["🐔", "Chicken|Poule|Poul"] };
       const R = i => isF(i) ? "f" : i === dog ? "d" : i === owl ? "o" : "c";
-      const DESC = { f: "Each night, choose a chicken. In the day, pretend to be a chicken!|Chaque nuit, choisis une poule. Le jour, fais semblant d'être une poule !|Sak aswar, swazir enn poul. Lizour, fer kouma dir to enn poul!", d: "Each night, you protect someone from the fox.|Chaque nuit, tu protèges quelqu'un du renard.|Sak aswar, to protez enn dimounn kont renar.", o: "Each night, you discover if someone is a fox.|Chaque nuit, tu découvres si quelqu'un est un renard.|Sak aswar, to dekouver si enn dimounn li renar.", c: "Find the foxes and vote to chase them away!|Trouve les renards et vote pour les chasser !|Trouv bann renar-la ek vote pou pouse zot!" };
+      const DESC = { f: "Each night, choose a chicken. In the day, pretend to be a chicken!|Chaque nuit, choisis une poule. Le jour, fais semblant d'être une poule !|Sak aswar, swazir enn poul. Lizour, fer kouma dir to enn poul!", d: "Each night, you protect someone from the fox. You are not told if it worked.|Chaque nuit, tu protèges quelqu'un du renard. Tu ne sauras pas si ça a marché.|Sak aswar, to protez enn dimounn kont renar. To pa pou kone si li finn marse.", o: "Watch someone at night. You learn if there is a fox among two people, never which one.|Surveille quelqu'un la nuit. Tu sauras s'il y a un renard parmi deux personnes, jamais lequel.|Vey enn dimounn aswar. To pou kone si ena enn renar parmi de dimounn, zame kisannla.", c: "Find the foxes and vote to chase them away!|Trouve les renards et vote pour les chasser !|Trouv bann renar-la ek vote pou pouse zot!" };
+      const friends = i => isF(i) && nf > 1 ? "<br>" + t("Other foxes:|Autres renards :|Lezot renar:") + " " + foxes.filter(x => x !== i).map(nm).join(" ") : "";
       const say = x => { if (o.voice) SN.speak(t(x)); };
-      for (const i of all(n)) await ui.secret(i, () => ui.reveal({ kicker: nm(i), danger: isF(i), html: role(...NAME[R(i)], isF(i) && nf > 1 ? t(DESC.f) + "<br>" + t("Other foxes:|Autres renards :|Lezot renar:") + " " + foxes.filter(x => x !== i).map(nm).join(" ") : DESC[R(i)], "You are|Tu es|To enn") }));
+      for (const i of all(n)) await ui.secret(i, () => ui.reveal({ kicker: nm(i), html: role(...NAME[R(i)], t(DESC[R(i)]) + friends(i), "You are|Tu es|To enn") }));
       const over = () => { const f = foxes.filter(i => alive.has(i)).length; return !f ? "c" : f >= alive.size - f ? "f" : ""; };
       const roles = () => `<div class="list">${all(n).map(i => `<div class="li ${alive.has(i) ? "" : "gone"}">${nm(i)}<b>${NAME[R(i)][0]} ${t(NAME[R(i)][1])}</b></div>`).join("")}</div>`;
+      const WAKE = {
+        f: "On the next screen, tap who you want to catch.|À l'écran suivant, touche celui que tu veux attraper.|Lor prosin lekran, tap lor sanla ki to anvi trape.",
+        d: "On the next screen, tap who you want to protect tonight.|À l'écran suivant, touche celui que tu veux protéger cette nuit.|Lor prosin lekran, tap lor sanla ki to anvi protez aswar.",
+        o: "On the next screen, tap someone to watch. The phone adds a second person.|À l'écran suivant, touche quelqu'un à surveiller. Le téléphone ajoute une deuxième personne.|Lor prosin lekran, tap lor enn dimounn pou veye. Telefonn-la azout enn deziem dimounn.",
+        tired: "Your eyes are tired: no more clues. Tap anyone on the next screen, so nobody guesses your role.|Tes yeux sont fatigués : plus d'indices. Touche n'importe qui à l'écran suivant, pour cacher ton rôle.|To lizie fatige: pena indis ankor. Tap ninport kisannla lor prosin lekran, pou kasiet to rol.",
+        c: "On the next screen, tap who looks like a fox to you. It's only to hide who does what.|À l'écran suivant, touche celui qui te semble être un renard. C'est juste pour cacher les rôles.|Lor prosin lekran, tap lor sanla ki kouma enn renar pou twa. Se zis pou kasiet bann rol."
+      };
       for (let night = 1; ; night++) {
         SN.setStatus(t("Night {n}|Nuit {n}|Lanwit {n}", { n: night }));
         say("Night falls on the henhouse. Pass the phone quietly.|La nuit tombe sur le poulailler. Faites passer le téléphone en silence.|Lanwit tonbe lor poulaye. Pas telefonn-la trankil.");
-        await ui.msg({ cls: "night", big: "🌙", title: "Night falls...|La nuit tombe...|Lanwit pe tonbe...", text: "Everyone gets the phone, one by one. Everyone taps something, so nobody can guess.|Chacun prend le téléphone, un par un. Tout le monde touche quelque chose, pour ne rien deviner.|Sakenn pran telefonn-la, enn par enn. Tou dimounn tap enn zafer, pou ki personn pa devine." });
+        await ui.msg({ cls: "night", big: "🌙", title: "Night falls...|La nuit tombe...|Lanwit pe tonbe...", text: "Everyone gets the phone, one by one. The screens look the same for everybody, so nobody can guess.|Chacun prend le téléphone, un par un. Les écrans sont pareils pour tout le monde : impossible de deviner.|Sakenn pran telefonn-la, enn par enn. Bann lekran parey pou tou dimounn, alor personn pa kapav devine." });
         const bites = {}; let saved = -1;
         for (const i of U.shuffle([...alive])) await ui.secret(i, async () => {
-          const r = R(i), ot = [...alive].filter(x => x !== i);
-          if (r === "f") { const p = await ui.pickPlayer({ kicker: "🦊", title: "Who do you catch tonight?|Qui attrapes-tu cette nuit ?|Kisannla to trape aswar?", only: ot.filter(x => !isF(x)) }); bites[p] = (bites[p] || 0) + 1; }
-          else if (r === "d") { const p = await ui.pickPlayer({ kicker: "🐶", title: "Who do you protect tonight?|Qui protèges-tu cette nuit ?|Kisannla to protez aswar?", text: "Not the same person twice in a row.|Pas deux fois de suite la même personne.|Pa mem dimounn de fwa deswit.", only: [...alive].filter(x => x !== lastDog) }); saved = lastDog = p; }
-          else if (r === "o") { const p = await ui.pickPlayer({ kicker: "🦉", title: "Who do you want to check?|Qui veux-tu vérifier ?|Kisannla to anvi verifie?", only: ot }); await ui.reveal({ kicker: nm(p), danger: isF(p), html: role(isF(p) ? "🦊" : "✅", isF(p) ? "It's a fox!|C'est un renard !|Li enn renar!" : "Not a fox|Pas un renard|Pa enn renar", "Keep it secret, or help the chickens carefully.|Garde le secret, ou aide les poules avec prudence.|Gard li sekre, ouswa ed bann poul-la ar prekosion.") }); }
-          else await ui.pickPlayer({ kicker: "🐔", title: "Who looks like a fox?|Qui ressemble à un renard ?|Kisannla kouma enn renar?", text: "Just for you. Nobody will know.|Juste pour toi. Personne ne le saura.|Zis pou twa. Personn pa pou kone.", only: ot });
+          const r = R(i), tired = r === "o" && !looks;
+          await ui.reveal({ kicker: nm(i), html: role(...NAME[r], t(WAKE[tired ? "tired" : r]) + friends(i), "🌙 You are|🌙 Tu es|🌙 To enn"), btn: "Next|Suivant|Swivan" });
+          const p = await ui.pickPlayer({ kicker: "🌙", title: "Tap one person|Touche une personne|Tap lor enn dimounn", only: [...alive].filter(x => x !== i), extra: [{ id: "no", label: "😴 Nobody tonight|😴 Personne cette nuit|😴 Personn aswar" }] });
+          let e = "💤", a = "Good night|Bonne nuit|Bonn nwit", b = "You chose to do nothing tonight.|Tu as choisi de ne rien faire cette nuit.|To finn swazir pa fer nanye aswar.";
+          const who = p === "no" ? "" : nm(p);
+          if (p !== "no") {
+            b = t("You tapped {n}. Sleep well!|Tu as touché {n}. Dors bien !|To finn tap lor {n}. Dormi bien!", { n: who });
+            if (r === "f") { if (isF(p)) b = t("{n} is a fox like you: nobody is caught by you tonight.|{n} est un renard comme toi : tu n'attrapes personne cette nuit.|{n} enn renar kouma twa: to pa trap personn aswar.", { n: who }); else { bites[p] = (bites[p] || 0) + 1; e = "🐾"; b = t("You go after {n}. Look innocent tomorrow!|Tu pars attraper {n}. Fais l'innocent demain !|To pe al trap {n}. Fer linosan demin!", { n: who }); } }
+            else if (r === "d") { saved = p; e = "🦴"; b = t("You sleep in front of {n}'s door.|Tu dors devant la porte de {n}.|To dormi devan laport {n}.", { n: who }); }
+            else if (r === "o" && !tired) {
+              const left = [...alive].filter(x => x !== i && x !== p && !seen.has(x));
+              if (seen.has(p) || !left.length) b = t("It is too dark around {n}. No clue tonight.|Il fait trop noir autour de {n}. Pas d'indice cette nuit.|Li tro nwar otour {n}. Pena indis aswar.", { n: who });
+              else {
+                const q = U.pick(left), pair = U.shuffle([p, q]).map(nm); looks--; seen.add(p); seen.add(q); e = "👀";
+                a = pair.join(" + "); b = isF(p) || isF(q) ? "There is a fox here... but which one? You can't be sure!|Il y a un renard ici... mais lequel ? Impossible d'être sûr !|Ena enn renar isi... me kisannla? To pa kapav sir!" : "No fox among these two.|Pas de renard parmi ces deux-là.|Pena renar parmi sa de-la.";
+              }
+            }
+          }
+          await ui.reveal({ kicker: nm(i), html: role(e, a, b, "🌙") });
         }, "Take the phone and stay quiet.|Prends le téléphone en silence.|Pran telefonn-la, res trankil.");
-        const m = Math.max(...Object.values(bites)), prey = +U.pick(Object.keys(bites).filter(k => bites[k] === m));
+        const m = Math.max(0, ...Object.values(bites)), prey = m ? +U.pick(Object.keys(bites).filter(k => bites[k] === m)) : -1;
         const lost = prey === saved ? -1 : prey; if (lost >= 0) alive.delete(lost);
         SFX.fanfare();
-        say(lost < 0 ? "Good morning! Nobody disappeared. The dog did a good job.|Bonjour ! Personne n'a disparu. Le chien a bien travaillé.|Bonzour! Personn pa finn disparet. Lisien-la finn bien travay." : t("Good morning! The fox caught {n}.|Bonjour ! Le renard a attrapé {n}.|Bonzour! Renar-la finn trap {n}.", { n: SN.players()[lost].n }));
-        await ui.msg({ big: "☀️", kicker: "Good morning!|Bonjour !|Bonzour!", title: lost < 0 ? "Nobody disappeared! Good dog!|Personne n'a disparu ! Bravo le chien !|Personn pa finn disparet! Bravo lisien!" : t("The fox caught {n}|Le renard a attrapé {n}|Renar-la finn trap {n}", { n: nm(lost) }), text: lost < 0 ? "" : "You are out. Don't say your role!|Tu es éliminé. Ne dis pas ton rôle !|To finn sorti. Pa dir to rol!" });
+        // a quiet morning is never explained: the fox may have stayed home, or the dog may have helped
+        say(lost < 0 ? "Good morning! Nobody disappeared last night.|Bonjour ! Personne n'a disparu cette nuit.|Bonzour! Personn pa finn disparet yer swar." : t("Good morning! {n} disappeared last night.|Bonjour ! {n} a disparu cette nuit.|Bonzour! {n} finn disparet yer swar.", { n: SN.players()[lost].n }));
+        await ui.msg({ big: "☀️", kicker: "Good morning!|Bonjour !|Bonzour!", title: lost < 0 ? "Nobody disappeared!|Personne n'a disparu !|Personn pa finn disparet!" : t("{n} disappeared!|{n} a disparu !|{n} finn disparet!", { n: nm(lost) }), text: lost < 0 ? "Was the fox asleep? Did the dog help? Nobody knows...|Le renard dormait-il ? Le chien a-t-il aidé ? Mystère...|Eski renar-la ti pe dormi? Eski lisien-la finn ede? Personn pa kone..." : "You are out. Don't say your role!|Tu es éliminé. Ne dis pas ton rôle !|To finn sorti. Pa dir to rol!" });
         let w = over(); if (!w) {
-          await ui.countdown({ big: "☀️", title: "Who is the fox?|Qui est le renard ?|Kisannla renar-la?", text: "Talk, accuse, defend yourself!|Discutez, accusez, défendez-vous !|Koze, akize, defann twa!", seconds: o.mins * 60, btns: [{ id: "v", label: "👉 Vote now|👉 Voter|👉 Vote aster" }] });
+          await ui.countdown({ title: "Who is the fox?|Qui est le renard ?|Kisannla renar-la?", text: "Talk, accuse, defend yourself!|Discutez, accusez, défendez-vous !|Koze, akize, defann twa!", seconds: o.mins * 60, btns: [{ id: "v", label: "👉 Vote now|👉 Voter|👉 Vote aster" }] });
           const v = await ui.pickPlayer({ title: "Who do you chase away?|Qui chassez-vous ?|Kisannla zot pouse?", text: "Point on three. Tap who got the most fingers.|Montrez du doigt à trois. Touchez celui qui a le plus de doigts.|Montre ar ledwa lor trwa. Tap lor sanla ki gagn plis ledwa.", only: [...alive], extra: [{ id: "no", label: "Nobody today|Personne aujourd'hui|Personn zordi" }] });
           if (v !== "no") { alive.delete(v); isF(v) ? SFX.good() : SFX.bad(); await ui.msg({ big: NAME[R(v)][0], title: t("{n} was: {r}|{n} était : {r}|{n} ti: {r}", { n: nm(v), r: t(NAME[R(v)][1]) }), text: isF(v) ? "Well done!|Bien joué !|Bien zwe!" : "Oh no, wrong one!|Oh non, ce n'était pas lui !|Ayo, pa ti li!" }); }
           w = over();
@@ -298,8 +325,8 @@
       const board = new Board();
       for (let r = 1; r <= o.rounds; r++) {
         round(r, o);
-        const w = Packs.draw(Packs.pool({ level: 1, cats: ["animals", "food", "home", "transport", "nature", "clothes"] }), 1, "painter")[0], fake = U.rnd(n);
-        for (const i of all(n)) await ui.secret(i, () => ui.reveal({ kicker: nm(i), danger: i === fake, html: i === fake ? role("🎭", "You are the fake painter!|Tu es le faux peintre !|To mem fos artis!", t("Pretend you know. Help: it is in \"{c}\".|Fais semblant de savoir. Aide : c'est dans « {c} ».|Fer kouma dir to kone. Led: li dan \"{c}\".", { c: w.cat.e + " " + t(w.cat.name) })) : wordCard(w, { desc: false, top: "Draw this|Dessine ça|Desinn sa" }) }));
+        const w = Packs.draw(Packs.pool({ level: 1, cats: ["animals", "food", "home", "transport", "nature", "clothes", "fun", "jobs", "places", "school"] }), 1, "painter")[0], fake = U.rnd(n);
+        for (const i of all(n)) await ui.secret(i, () => ui.reveal({ kicker: nm(i), html: i === fake ? role("🎭", "You are the fake painter!|Tu es le faux peintre !|To mem fos artis!", t("Pretend you know. Help: it is in \"{c}\".|Fais semblant de savoir. Aide : c'est dans « {c} ».|Fer kouma dir to kone. Led: li dan \"{c}\".", { c: w.cat.e + " " + t(w.cat.name) })) : wordCard(w, { desc: false, top: "Draw this|Dessine ça|Desinn sa" }) }));
         const st = U.rnd(n), order = all(2 * n).map(k => (st + k) % n);
         const strokes = await ui.view({ cls: "drawing", body: `<p class="kicker" id="who"></p><canvas class="canvas" id="cv"></canvas><p class="lead center-text">${t("One line, without lifting your finger.|Un seul trait, sans lever le doigt.|Enn sel tre, pa lev to ledwa.")}</p>`, foot: `<button class="btn" id="next" disabled>${t("Next painter|Peintre suivant|Prosin artis")}</button>` }, (root, done) => {
           let cv = root.querySelector("#cv"), k = 0, pad; const base = [], who = root.querySelector("#who"), nx = root.querySelector("#next");

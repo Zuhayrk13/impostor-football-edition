@@ -53,7 +53,7 @@
     ],
     ex: "The card says 🎣 FISHING. Hold a rod, wait, then pull hard!|La carte dit 🎣 PÊCHER. Tiens une canne, attends, puis tire fort !|Kart-la dir 🎣 LAPES. Tini enn gol, atann, apre ris for!",
     opts: [{ ...T.rounds }, "secs"],
-    run: c => solo(c, { deck: U.shuffle([...Packs.draw(Packs.pool({ cats: ["actions"] }), 26, "mime"), ...Packs.draw(Packs.pool({ level: 1, cats: ["animals", "jobs"] }), 26, "mime2")]), render: withDesc, intro: "{n} is the actor|{n} fait le mime|{n} pou mime", sub: "Only the actor looks at the screen. No sounds!|Seul le mime regarde l'écran. Aucun bruit !|Zis sanla ki mime get lekran-la. San tapaz!" })
+    run: c => solo(c, { deck: U.shuffle([...Packs.draw(Packs.pool({ cats: ["actions"] }), 40, "mime"), ...Packs.draw(Packs.pool({ level: 1, cats: ["animals", "jobs", "sports", "fun", "transport"] }), 40, "mime2")]), render: withDesc, intro: "{n} is the actor|{n} fait le mime|{n} pou mime", sub: "Only the actor looks at the screen. No sounds!|Seul le mime regarde l'écran. Aucun bruit !|Zis sanla ki mime get lekran-la. San tapaz!" })
   });
 
   /* ================= HUM ================= */
@@ -67,7 +67,7 @@
     ],
     ex: "The card says \"Happy Birthday\". Hum: mm mm mmm mm mmm mmm!|La carte dit « Joyeux anniversaire ». Fredonne : mm mm mmm mm mmm mmm !|Kart-la dir \"Zwaye laniverser\". Fredonn: mm mm mmm mm mmm mmm!",
     opts: [{ ...T.rounds }, "secs"],
-    run: c => solo(c, { deck: Packs.draw(F.SONGS, 26, "songs"), render: s => `<div class="tc-e">🎵</div><div class="card-target">${t(s)}</div>`, intro: "{n} hums|{n} fredonne|{n} fredonne", sub: "Only the singer looks at the screen.|Seul le chanteur regarde l'écran.|Zis santer-la get lekran-la." })
+    run: c => solo(c, { deck: Packs.draw(F.SONGS, F.SONGS.length, "songs"), render: s => `<div class="tc-e">🎵</div><div class="card-target">${t(s)}</div>`, intro: "{n} hums|{n} fredonne|{n} fredonne", sub: "Only the singer looks at the screen.|Seul le chanteur regarde l'écran.|Zis santer-la get lekran-la." })
   });
 
   /* ================= DON'T SAY IT ================= */
@@ -247,8 +247,8 @@
     ],
     ex: "Row \"Animals\", letter S: snake, serpent, singe or... sat! All good.|Ligne « Animaux », lettre S : serpent, singe, snake ou... sat ! Tout est bon.|Lalign \"Zanimo\", let S: sat, serpan, snake ouswa singe! Tou korek.",
     async run({ finish }) {
-      const teams = await SN.makeTeams(2), ROWS = [["🦁", "Animals|Animaux|Zanimo"], ["🍛", "Food|À manger|Manze"], ["🏠", "In the house|À la maison|Dan lakaz"], ["🧒", "First names|Prénoms|Prenon"], ["🌍", "Places|Lieux|Plas"]];
-      const rows = U.sample(ROWS, 3), cols = U.sample([..."BCDFLMPST"], 3), own = Array(9).fill(-1), LINES = [[0, 1, 2], [3, 4, 5], [6, 7, 8], [0, 3, 6], [1, 4, 7], [2, 5, 8], [0, 4, 8], [2, 4, 6]]; let x = U.rnd(2), win = -1;
+      const teams = await SN.makeTeams(2), ROWS = [["🦁", "Animals|Animaux|Zanimo"], ["🍛", "Food|À manger|Manze"], ["🏠", "In the house|À la maison|Dan lakaz"], ["🧒", "First names|Prénoms|Prenon"], ["🌍", "Places|Lieux|Plas"], ["👷", "Jobs|Métiers|Metie"], ["👕", "To wear|À porter|Pou mete"], ["🌴", "In nature|Dans la nature|Dan lanatir"], ["🏖️", "At the beach|À la plage|Laplaz"], ["🎉", "At a party|À une fête|Dan enn fet"], ["🏫", "At school|À l'école|Dan lekol"], ["🍳", "In the kitchen|Dans la cuisine|Dan lakwizinn"], ["🎨", "Things of any colour|N'importe quel objet|Ninport ki zafer"], ["🏅", "Sports and games|Sports et jeux|Spor ek zwe"]];
+      const rows = U.sample(ROWS, 3), cols = U.sample([..."ABCDFGLMPRST"], 3), own = Array(9).fill(-1), LINES = [[0, 1, 2], [3, 4, 5], [6, 7, 8], [0, 3, 6], [1, 4, 7], [2, 5, 8], [0, 4, 8], [2, 4, 6]]; let x = U.rnd(2), win = -1;
       const cnt = v => own.filter(k => k === v).length;
       while (win < 0 && own.includes(-1)) {
         const c = await ui.view({ body: `<div class="stack">${kit.teamStrip(teams, [cnt(0), cnt(1)], x)}<p class="lead center-text">${t("{n}: choose a square|{n} : choisissez une case|{n}: swazir enn kare", { n: `<b>${teams[x].label}</b>` })}</p><div class="grid4"><div></div>${cols.map(k => `<div class="gl">${k}</div>`).join("")}${rows.map((r, i) => `<div class="gr"><i>${r[0]}</i>${t(r[1])}</div>${cols.map((_, j) => { const k = i * 3 + j; return `<button class="gc ${own[k] >= 0 ? "own" : ""}" data-k="${k}" ${own[k] >= 0 ? "disabled" : ""} style="--tc:${own[k] >= 0 ? teams[own[k]].color : "transparent"}">${own[k] >= 0 ? teams[own[k]].emoji : "?"}</button>`; }).join("")}`).join("")}</div></div>` }, (root, done) => root.querySelectorAll("[data-k]").forEach(b => b.onclick = () => { SFX.tap(); done(+b.dataset.k); }));

@@ -79,6 +79,8 @@
     if (line.startsWith("#")) CATS.push({ id: p[0].slice(1).trim(), e: p[1], name: [p[2], p[3], p[4]] });
     else if (p.length === 8) WORDS.push({ e: p[0], w: [p[1], p[2], p[3]], lv: +p[4], d: [p[5], p[6], p[7]], cat: CATS[CATS.length - 1] });
   }
+  /* keep one word per picture */
+  const uniq = list => { const s = new Set(); return list.filter(w => !s.has(w.e) && s.add(w.e)); };
   const showAll = () => Store.get("allLangs", true);
   const wt = w => t(w.w);
   /* the word in the other two languages (skipping identical spellings) */
@@ -437,6 +439,6 @@
     }
   }
 
-  window.SN = { app, Store, U, L, LANGS, t, WORDS, CATS, wt, others, otherHTML, wordCard, matchWord, showAll, nm, SFX, vibrate, speak, stopSpeaking, ui, Board, Packs, makeTeams, confetti,
+  window.SN = { app, Store, U, L, LANGS, t, WORDS, CATS, uniq, wt, others, otherHTML, wordCard, matchWord, showAll, nm, SFX, vibrate, speak, stopSpeaking, ui, Board, Packs, makeTeams, confetti,
     Abort, abortAll, revive, onCleanup, runCleanups, setStatus, setHeader: h => { HEADER = h; }, getHeader: () => HEADER, setPlayers: p => { PLAYERS = p; }, players: () => PLAYERS };
 })();
